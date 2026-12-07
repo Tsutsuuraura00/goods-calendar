@@ -1,6 +1,6 @@
 {
   "siteTitle": "굿즈 발매 캘린더",
-  "updatedAt": "2026-12-07T02:18:51.654Z",
+  "updatedAt": "2026-12-07T03:31:20.361Z",
   "shops": [
     {
       "id": "shop_mwepkj2h8axb",
@@ -1896,28 +1896,6 @@
       ]
     },
     {
-      "id": "ev_mxcmt9gz5kem",
-      "title": "[치이카와 포켓] 공식 굿즈 5탄 출시",
-      "type": "release",
-      "start": "2026-12-01",
-      "end": "2026-12-31",
-      "time": "2026년 12월 (날짜 미정)",
-      "location": "",
-      "items": [
-        {
-          "name": "치이카와 포켓 공식 굿즈 5탄",
-          "price": "",
-          "note": "상세 추후 공지"
-        }
-      ],
-      "description": "『치이카와 포켓』 공식 굿즈 5탄이 2026년 12월에 출시 확정.\n어떤 굿즈가 나올지는 추후 공지 예정.\n※ 정확한 날짜 미정 → 12월 전체로 임시 입력.\n출처: 치이카와 포켓 공식 X @chiikawa_pt_jp",
-      "link": "https://chiikawa-pocket-goods-store.com/",
-      "image": "https://cdn.imagetourls.com/uploads/tyImg/1dWk4CQFN.png",
-      "shopIds": [
-        "shop_mwepkj2h8axb"
-      ]
-    },
-    {
       "id": "ev_mxcmt9h02l3t",
       "title": "[극장판 치이카와] 10주차 평일 특전 - 모닥불 포스터",
       "type": "etc",
@@ -2819,6 +2797,73 @@
       "description": "14시 팝콘D플레이(앱/웹) 사전 예약 진행 예정\n2차 팝업 기간 12/11~1/10\n2027년 1월 1일은 더현대 전체 휴무로 팝업도 진행하지 않습니다.",
       "link": "https://www.popcondplay.com/reserve/view/121",
       "image": "https://cdn.popcondplay.com/booking_goods/20261124074937_6b04c3016dfcb.jpg"
+    },
+    {
+      "id": "ev_mxcpr59kmqrt",
+      "title": "[치이카와 포켓] 공식 굿즈 5탄 발매 (백설공주·서커스 의상)",
+      "type": "release",
+      "start": "2026-12-19",
+      "end": "",
+      "time": "",
+      "location": "",
+      "items": [
+        {
+          "name": "백설공주 마스코트 (전 8종)",
+          "price": "각 2,200엔",
+          "note": ""
+        },
+        {
+          "name": "백설공주 사과 티포트",
+          "price": "3,300엔",
+          "note": ""
+        },
+        {
+          "name": "백설공주 사과 머그컵 (3종)",
+          "price": "각 2,200엔",
+          "note": ""
+        },
+        {
+          "name": "백설공주 바스타월",
+          "price": "3,025엔",
+          "note": ""
+        },
+        {
+          "name": "백설공주 클리어파일",
+          "price": "440엔",
+          "note": ""
+        },
+        {
+          "name": "백설공주 트레이딩 자수 캔뱃지",
+          "price": "단품 385엔 / BOX 2,695엔",
+          "note": ""
+        },
+        {
+          "name": "백설공주 스마트폰에 붙일 수 있는 사이즈 스티커",
+          "price": "각 330엔",
+          "note": ""
+        },
+        {
+          "name": "백설공주 큰 토트백",
+          "price": "3,630엔",
+          "note": ""
+        },
+        {
+          "name": "백설공주 핸드타월",
+          "price": "각 880엔",
+          "note": ""
+        },
+        {
+          "name": "백설공주 L/S 티셔츠 화이트 (프리사이즈)",
+          "price": "4,510엔",
+          "note": ""
+        }
+      ],
+      "description": "『치이카와 포켓』 공식 굿즈 5탄 출시 확정. 12/19(토)부터 '백설공주 의상'과 '서커스 의상'을 모티브로 한 공식 굿즈 등장.\n· 위 상품 목록은 백설공주 라인 (서커스 라인 상품은 추후 확인)\n· 이미지는 예시\n자세한 내용은 치이카와 포켓 굿즈 스토어 공지 확인.\n출처: 치이카와 포켓 공식 X @chiikawa_pt_jp",
+      "link": "https://chiikawa-pocket-goods-store.com/",
+      "image": "https://cdn.imagetourls.com/uploads/tyImg/1dWk4CQFN.png",
+      "shopIds": [
+        "shop_mwepkj2h8axb"
+      ]
     }
   ]
 }
