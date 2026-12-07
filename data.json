@@ -1,6 +1,6 @@
 {
   "siteTitle": "굿즈 발매 캘린더",
-  "updatedAt": "2026-12-07T02:09:05.179Z",
+  "updatedAt": "2026-12-07T02:18:30.810Z",
   "shops": [
     {
       "id": "shop_mwepkj2h8axb",
@@ -2819,6 +2819,22 @@
         "shop_mwvjpfaadc4j",
         "shop_mwvjpfaas2ev"
       ]
+    },
+    {
+      "id": "ev_mxcn38sdim7q",
+      "title": "더현대 치이카와 클리닉 2차 팝업 사전예약",
+      "type": "popup",
+      "start": "2026-12-07",
+      "end": "",
+      "time": "14시 오픈",
+      "shopIds": [
+        "shop_mwlw6zlc68at"
+      ],
+      "location": "",
+      "items": [],
+      "description": "14시 팝콘D플레이(앱/웹) 사전 예약 진행 예정\n2차 팝업 기간 12/11~1/10\n2027년 1월 1일은 더현대 전체 휴무로 팝업도 진행하지 않습니다.",
+      "link": "https://www.popcondplay.com/reserve/view/121",
+      "image": "https://cdn.popcondplay.com/booking_goods/20261124074937_6b04c3016dfcb.jpg"
     }
   ]
 }
