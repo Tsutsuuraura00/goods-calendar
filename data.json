@@ -1,6 +1,6 @@
 {
   "siteTitle": "굿즈 발매 캘린더",
-  "updatedAt": "2026-11-25T03:09:58.036Z",
+  "updatedAt": "2026-12-07T02:09:02.522Z",
   "shops": [
     {
       "id": "shop_mwepkj2h8axb",
@@ -232,7 +232,7 @@
       "kind": "offline",
       "url": "https://www.everland.com/everland/home/main",
       "address": "경기 용인시",
-      "note": ""
+      "note": "콜라보 매장: 그랜드엠포리엄, 메모리얼샵"
     },
     {
       "id": "shop_mwvjpfaadc4j",
@@ -240,7 +240,119 @@
       "kind": "offline",
       "url": "https://www.everland.com/caribbeanbay/home/main",
       "address": "경기 용인시",
+      "note": "콜라보 매장: 나비오샵"
+    },
+    {
+      "id": "shop_mxcmt9gzl0yr",
+      "name": "도쿄 바나나",
+      "kind": "offline",
+      "url": "",
+      "address": "",
+      "note": "공식 X @tokyobanana1991"
+    },
+    {
+      "id": "shop_mxcmt9gzmnn9",
+      "name": "아소뷰몰",
+      "kind": "online",
+      "url": "",
+      "address": "",
+      "note": "티켓 구매 시 등록한 이메일로 주문 안내"
+    },
+    {
+      "id": "shop_mxcmt9gz0f6i",
+      "name": "PARADE 프라이즈",
+      "kind": "offline",
+      "url": "https://www.parade-inc.net/",
+      "address": "일본 게임센터",
+      "note": "크레인게임 등 프라이즈 경품"
+    },
+    {
+      "id": "shop_mxcmt9gzfblk",
+      "name": "치이카와 모구모구 본포 가마쿠라점",
+      "kind": "offline",
+      "url": "https://www.chiikawamogumogu.jp/stores/kamakura/",
+      "address": "일본 가나가와현 가마쿠라",
+      "note": "한정 굿즈·입점 예약은 공식 사이트·SNS에서 안내 예정"
+    },
+    {
+      "id": "shop_mxcmt9gz61s5",
+      "name": "한일DI 스마트스토어",
+      "kind": "online",
+      "url": "https://smartstore.naver.com/hanildi",
+      "address": "",
       "note": ""
+    },
+    {
+      "id": "shop_mxcmt9gz06hm",
+      "name": "미니소",
+      "kind": "offline",
+      "url": "https://www.instagram.com/miniso_friends_kr/",
+      "address": "국내 미니소 매장",
+      "note": "공식 인스타 @miniso_friends_kr"
+    },
+    {
+      "id": "shop_mxcmt9gza4mu",
+      "name": "대원무비",
+      "kind": "offline",
+      "url": "https://litt.ly/daewonmedia_movie",
+      "address": "",
+      "note": "극장판 치이카와 배급 · 공식 X @DaewonMovie"
+    },
+    {
+      "id": "shop_mxcmt9gz3czn",
+      "name": "A.P.J.",
+      "kind": "both",
+      "url": "https://apj-online.com/",
+      "address": "치이카와랜드·치이카와마켓·로프트·핸즈 등",
+      "note": "A.P.J. 온라인숍"
+    },
+    {
+      "id": "shop_mxcmt9gzonmt",
+      "name": "치이카와랜드",
+      "kind": "offline",
+      "url": "https://line.me/R/ti/p/@786sasix",
+      "address": "일본 각지 치이카와랜드 매장",
+      "note": "입점 예약은 LINE 공식 계정"
+    },
+    {
+      "id": "shop_mxcmt9gz0jwc",
+      "name": "치이카와 모구모구 본포",
+      "kind": "offline",
+      "url": "https://www.chiikawamogumogu.jp/",
+      "address": "일본 각지 (후시미·카와고에·오타루 등)",
+      "note": "입점 예약은 LINE 공식 계정"
+    },
+    {
+      "id": "shop_mxcmt9gzypud",
+      "name": "대원미디어 네이버 스토어",
+      "kind": "online",
+      "url": "https://brand.naver.com/daewonmedia",
+      "address": "",
+      "note": ""
+    },
+    {
+      "id": "shop_mxcmt9gzyuwc",
+      "name": "Talking (온라인스토어)",
+      "kind": "online",
+      "url": "https://shop.talkingheads.biz/",
+      "address": "",
+      "note": ""
+    },
+    {
+      "id": "shop_mxcmt9gzr66d",
+      "name": "치이카와 광저우 바이어탄 완샹청 플래그십 스토어",
+      "kind": "offline",
+      "url": "",
+      "address": "중국 광저우 바이어탄 완샹청",
+      "note": "광저우 2호점 · 웨이보/샤오홍슈 chiikawa吉伊卡哇"
+    },
+    {
+      "id": "shop_mxcmt9gz6mbu",
+      "name": "맥도날드",
+      "kind": "offline",
+      "url": "https://www.instagram.com/mcdonalds_kr/",
+      "address": "국내 맥도날드 매장",
+      "note": "공식 인스타 @mcdonalds_kr"
     }
   ],
   "events": [
@@ -1585,20 +1697,20 @@
       "type": "preorder",
       "start": "2026-12-04",
       "end": "2026-12-25",
-      "time": "12/4 11:00 ~ 12/25 23:59",
+      "time": "12/4 12:00 ~ 12/25 23:59",
       "location": "",
       "items": [
         {
-          "name": "치이카와 크리스마스 마켓 굿즈",
+          "name": "치이카와 크리스마스 마켓 굿즈 (티켓 소지자 우선 주문)",
           "price": "",
-          "note": "대상 상품·신청 방법은 추후 안내"
+          "note": "티켓 1장당 상품별 1개 · 랜덤 상품은 상품별 8개까지"
         }
       ],
-      "description": "『치이카와 크리스마스 마켓』 굿즈를 구매하지 못한 분들을 위해 「치이카와 포켓 굿즈 스토어(온라인 스토어)」에서 예약 판매 실시.\n접수 기간: 12/4(금) 11:00 ~ 12/25(금) 23:59\n※ 접속이 집중될 수 있음. 상한에 도달하면 즉시 종료.\n대상 상품이나 신청 방법 등 세부 사항은 추후 안내 예정.",
-      "link": "https://x.com/chiikawa_xmas/status/2125165080686088594",
-      "image": "",
+      "description": "① 티켓 소지자 우선 접수 (아소뷰몰)\n기간: 2026.12.4(금) 12:00 ~ 12.25(금) 23:59\n대상: 기간 중 티켓이 있는 사람 (실제 방문 여부 무관)\n한도: 티켓 1장당 상품별 1개, 랜덤 상품은 상품별 8개까지. 현장에서 이미 산 상품도 한도 안에서 다시 주문 가능.\n신청 방법: 티켓 구매 시 등록한 이메일로 아소뷰가 안내 메일 발송.\n주문 대상 제외: 큰 풍선, 쇼핑백, 종이 쇼퍼, 비닐 쇼퍼(대·소), 움직이는 트리 토끼 인형, 크리스마스 리스 인형, Kiramekko 테디베어 크리스마스, 라이팅 펜던트(별)\n\n티켓 환불 (11/26~12/2 신청 마감): 11/28 이후 방문 티켓을 환불하면 ①에는 참여 불가, ②로만 구매 가능.\n\n※ 예약 판매에서 주문 판매(수주생산)로 변경. 접수 종료 후 주문 수량만큼 생산하므로 배송까지 시간이 꽤 걸림 (배송 시기 확인 중).\n자세한 일정은 공식 X @chiikawa_xmas 에서 순차 공지.",
+      "link": "https://contents-abema.com/chiikawa-christmas-market/",
+      "image": "https://contents-abema.com/chiikawa-christmas-market/_astro/983393c9dd0a6a87566690c46d7fbc683f6bc0cc09e5a42b6555ab7355a03d96.webp",
       "shopIds": [
-        "shop_mwepkj2h8axb"
+        "shop_mxcmt9gzmnn9"
       ]
     },
     {
@@ -1636,6 +1748,1075 @@
       "link": "https://www.everland.com/everland/home/main",
       "image": "https://www.everland.com/contents/ia/contents/banner/3d26b2ae856b4525adc6ff9eb038cc21.jpg",
       "shopIds": [
+        "shop_mwvjpfaas2ev"
+      ]
+    },
+    {
+      "id": "ev_mxcmt9gzi3sn",
+      "title": "[캡슐토이] 치이카와 PUKU CHURU seal ②",
+      "type": "release",
+      "start": "2026-11-21",
+      "end": "2026-11-30",
+      "time": "11월 하순 순차 발매",
+      "location": "전국 캡슐토이 자판기",
+      "items": [
+        {
+          "name": "PUKU CHURU seal ② (전 5종)",
+          "price": "400엔",
+          "note": "1캡슐 3시트 · 씰 19~24매 · 대지 약 H65mm"
+        }
+      ],
+      "description": "볼록한 입체감과 츄르츄르한 광택감의 귀여운 씰 제2탄! 반짝반짝 홀로그램 포함.\n캡슐토이, 전 5종 (1캡슐당 3시트·씰 19~24매), 1회 400엔.\n전국 캡슐토이 자판기에서 구매 가능.\n2026년 11월 하순부터 순차 발매 예정 (정확한 날짜 미정 → 11/21~11/30로 입력).",
+      "link": "https://www.parade-inc.net/products/c261003",
+      "image": "https://www.parade-inc.net/wp-parade/wp-content/uploads/2026/11/260930_chiikawa_PUKUCHURU-seal2_1.jpg",
+      "shopIds": [
+        "shop_mwizxkjn739j"
+      ]
+    },
+    {
+      "id": "ev_mxcmt9gzgsbw",
+      "title": "[도쿄 바나나 × 치이카와] JR 우에노역 팝업스토어",
+      "type": "popup",
+      "start": "2026-12-01",
+      "end": "2026-12-21",
+      "time": "10:00~21:00 (12/1 12:00~, 12/21 ~17:00)",
+      "location": "JR 우에노역 중앙 개찰구 밖 그랜드 컨코스 이벤트 스페이스",
+      "items": [
+        {
+          "name": "치이카와 바나나 푸린 케이크 4개입",
+          "price": "853엔",
+          "note": "전 기간"
+        },
+        {
+          "name": "치이카와 바나나 푸린 케이크 8개입",
+          "price": "1,706엔",
+          "note": "전 기간 · 오리지널 스티커 랜덤 1장"
+        },
+        {
+          "name": "치이카와 쿠키 샌드 바나나 밀크 맛 12매입",
+          "price": "1,850엔",
+          "note": "전 기간"
+        },
+        {
+          "name": "치이카와 쿠키 샌드 바나나 밀크 맛 18매입",
+          "price": "2,700엔",
+          "note": "전 기간 · 오리지널 스티커 랜덤 1장"
+        },
+        {
+          "name": "치이카와×도쿄 바나나 토트백 (단품)",
+          "price": "1,350엔",
+          "note": "12/1~12/11"
+        },
+        {
+          "name": "치이카와×도쿄 바나나 토트백 세트",
+          "price": "4,500엔",
+          "note": "12/1~12/11 · 푸린 케이크 8개입+쿠키 샌드 12매입+토트백"
+        },
+        {
+          "name": "치이카와×도쿄 바나나 에코백 (단품)",
+          "price": "1,200엔",
+          "note": "12/12~12/21 · 뒷면에도 일러스트"
+        },
+        {
+          "name": "치이카와 바나나 푸린 케이크 에코백 세트 4개입",
+          "price": "1,900엔",
+          "note": "12/12~12/21"
+        },
+        {
+          "name": "치이카와 바나나 푸린 케이크 에코백 세트 8개입",
+          "price": "2,700엔",
+          "note": "12/12~12/21"
+        }
+      ],
+      "description": "「치이카와」×「도쿄 바나나」 팝업스토어가 JR 우에노역에 기간 한정 등장. 모두 우에노역 최초 등장.\n기간: 2026.12.1(화) ~ 12.21(월)\n영업: 10:00~21:00 (※12/1은 12:00~21:00, 12/21은 10:00~17:00)\n장소: 중앙 개찰구 밖 그랜드 컨코스 이벤트\n· 행사 기간 중 취급 상품 변경: 12/1~12/11 토트백, 12/12~12/21 에코백\n※ 인기 상품으로 조기 품절 가능. 역 상황 등에 따라 내용 변경·중지 가능.\n출처: 도쿄 바나나 공식 X",
+      "link": "https://x.com/tokyobanana1991/status/2125763976210551132",
+      "image": "https://pbs.twimg.com/media/HXiaZkla8AAH4gu?format=jpg&name=large",
+      "shopIds": [
+        "shop_mxcmt9gzl0yr"
+      ]
+    },
+    {
+      "id": "ev_mxcmt9gzuv1p",
+      "title": "[파레드 프라이즈] 치이카와 운우라 리본 BIG 누이구루미",
+      "type": "release",
+      "start": "2026-12-01",
+      "end": "2026-12-10",
+      "time": "12월 상순 순차 전개",
+      "location": "일본 게임센터 (프라이즈)",
+      "items": [
+        {
+          "name": "운우라 리본 BIG 누이 · 치이카와",
+          "price": "",
+          "note": "약 H30cm"
+        },
+        {
+          "name": "운우라 리본 BIG 누이 · 하치와레",
+          "price": "",
+          "note": "약 H30cm"
+        },
+        {
+          "name": "운우라 리본 BIG 누이 · 우사기",
+          "price": "",
+          "note": "약 H30cm"
+        }
+      ],
+      "description": "물방울무늬 의상이 특징! 치이카와들이 BIG 사이즈 인형으로.\n전 3종, 사이즈 약 H30cm.\n크레인게임 등 프라이즈 경품 (판매 상품 아님)\n2026년 12월 상순부터 순차 전개 예정 (정확한 날짜 미정 → 12/1~12/10로 입력).",
+      "link": "https://www.parade-inc.net/products/p261203",
+      "image": "https://www.parade-inc.net/wp-parade/wp-content/uploads/2026/11/chiikawa_unuraribbon_BIGnuigurumi_1.jpg",
+      "shopIds": [
+        "shop_mxcmt9gz0f6i"
+      ]
+    },
+    {
+      "id": "ev_mxcmt9gzxx14",
+      "title": "[파레드 프라이즈] 치이카와 콜렉트 북",
+      "type": "release",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "time": "12월 프라이즈",
+      "location": "일본 게임센터 (프라이즈)",
+      "items": [
+        {
+          "name": "치이카와 콜렉트 북",
+          "price": "",
+          "note": "씰·카드 수납 · 세부 사항 추후 공지"
+        }
+      ],
+      "description": "파레드 12월 프라이즈 신정보. 씰이나 카드를 컬렉션할 수 있는 콜렉트 북 등장!\n크레인게임 등 프라이즈 경품 (판매 상품 아님).\n세부 사항은 추후 공지 예정 (정확한 날짜 미정 → 12월 전체로 입력).\n출처: parade_prize 공식 인스타",
+      "link": "https://www.instagram.com/p/DgbUwCGiVM1/",
+      "image": "https://cdn.imagetourls.com/uploads/tyImg/1aMnHhFxA.png",
+      "shopIds": [
+        "shop_mxcmt9gz0f6i"
+      ]
+    },
+    {
+      "id": "ev_mxcmt9gzjg81",
+      "title": "[캡슐토이] 치이카와 마스코트 달린 꼬리 슈슈",
+      "type": "release",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "time": "12월 순차 발매",
+      "location": "전국 캡슐토이 자판기",
+      "items": [
+        {
+          "name": "마스코트 달린 꼬리 슈슈 (전 5종)",
+          "price": "",
+          "note": "치이카와·하치와레·우사기·모몽가 등 · 머리끈/팔찌로 사용"
+        }
+      ],
+      "description": "파레드 12월 캡슐토이 신상. 캐릭터 마스코트가 달린 꼬리 슈슈(머리끈), 머리를 묶거나 손목에 차는 등 다양하게 사용.\n12월 순차 발매 예정 (정확한 날짜 미정 → 12월 전체로 입력). 발매일은 지역·점포에 따라 다를 수 있음.\n가격 등 세부 사항은 추후 공지 예정.\n출처: parade_capsuletoy 공식 인스타",
+      "link": "https://www.instagram.com/p/DgY9sT0gZdC/",
+      "image": "https://cdn.imagetourls.com/uploads/tyImg/l4iZ6vSl.png",
+      "shopIds": [
+        "shop_mwizxkjn739j"
+      ]
+    },
+    {
+      "id": "ev_mxcmt9gz5kem",
+      "title": "[치이카와 포켓] 공식 굿즈 5탄 출시",
+      "type": "release",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "time": "2026년 12월 (날짜 미정)",
+      "location": "",
+      "items": [
+        {
+          "name": "치이카와 포켓 공식 굿즈 5탄",
+          "price": "",
+          "note": "상세 추후 공지"
+        }
+      ],
+      "description": "『치이카와 포켓』 공식 굿즈 5탄이 2026년 12월에 출시 확정.\n어떤 굿즈가 나올지는 추후 공지 예정.\n※ 정확한 날짜 미정 → 12월 전체로 임시 입력.\n출처: 치이카와 포켓 공식 X @chiikawa_pt_jp",
+      "link": "https://chiikawa-pocket-goods-store.com/",
+      "image": "https://cdn.imagetourls.com/uploads/tyImg/1dWk4CQFN.png",
+      "shopIds": [
+        "shop_mwepkj2h8axb"
+      ]
+    },
+    {
+      "id": "ev_mxcmt9h02l3t",
+      "title": "[극장판 치이카와] 10주차 평일 특전 - 모닥불 포스터",
+      "type": "etc",
+      "start": "2026-12-02",
+      "end": "2026-12-08",
+      "time": "",
+      "location": "진행 극장은 공지 확인",
+      "items": [
+        {
+          "name": "모닥불 포스터",
+          "price": "",
+          "note": "10주차 평일 현장 증정"
+        }
+      ],
+      "description": "극장판 치이카와: 인어섬의 비밀 10주차 평일 현장 증정 — 모닥불 포스터.\n※ 증정 기간은 9주차(11/25~12/1) 다음 주 평일 기준으로 12/2(수)~12/8(화) 임시 입력. 진행 극장·정확한 기간은 공지 및 극장 홈페이지·앱 확인.",
+      "link": "https://www.instagram.com/p/DgV9a-PDDiO/",
+      "image": "https://cdn.imagetourls.com/uploads/tyImg/hPO6JO6t.png",
+      "shopIds": [
+        "shop_mwevxnwqixm1",
+        "shop_mwevxnwqvi48",
+        "shop_mwevxnwqvurt"
+      ]
+    },
+    {
+      "id": "ev_mxcmt9h0fwaf",
+      "title": "[TALKING ODM] 치이카와 라코 디자인 커스텀 굿즈",
+      "type": "release",
+      "start": "2026-12-02",
+      "end": "",
+      "time": "",
+      "location": "",
+      "items": [
+        {
+          "name": "온천 타월 & 온천풍 키홀더 세트",
+          "price": "",
+          "note": ""
+        },
+        {
+          "name": "블랭킷 (하프 사이즈, 전면 프린트)",
+          "price": "",
+          "note": ""
+        },
+        {
+          "name": "지퍼 파카",
+          "price": "",
+          "note": ""
+        },
+        {
+          "name": "긴소매 티셔츠",
+          "price": "",
+          "note": ""
+        },
+        {
+          "name": "티셔츠 (5.6oz)",
+          "price": "",
+          "note": ""
+        },
+        {
+          "name": "캡",
+          "price": "",
+          "note": ""
+        },
+        {
+          "name": "스웨트",
+          "price": "",
+          "note": ""
+        },
+        {
+          "name": "풀오버 파카",
+          "price": "",
+          "note": ""
+        },
+        {
+          "name": "토트백",
+          "price": "",
+          "note": ""
+        },
+        {
+          "name": "에코백",
+          "price": "",
+          "note": ""
+        },
+        {
+          "name": "미니 타월",
+          "price": "",
+          "note": ""
+        },
+        {
+          "name": "머그컵 (약 300ml)",
+          "price": "",
+          "note": ""
+        }
+      ],
+      "description": "치이카와 라코(해달) 디자인 「ゆっくり休んで!!(푹 쉬어!!)」 — 사우나를 즐기는 라코와 모몽가를 그린 디자인의 커스텀 굿즈.\n· 완전 주문 생산: 입금 다음 날부터 영업일 기준 5~10일 후 발송 (발매 직후엔 더 걸릴 수 있음)\n· 고객 사정에 의한 반품·교환 불가, 배송일 지정 불가\n· 가격은 상품 페이지 확인",
+      "link": "https://odm-shop.talking.design/blogs/news/ck-rakko-2026-lp",
+      "image": "https://cdn.shopify.com/s/files/1/0786/0538/6009/files/261202_odm_ck_chiikawarakko_sns_top_lp_01.png?v=1796022211",
+      "shopIds": [
+        "shop_mwvjpfaaltcd"
+      ]
+    },
+    {
+      "id": "ev_mxcmt9h0obfa",
+      "title": "[한일DI] 먼작귀 감옥 수세미 세트 예약판매",
+      "type": "preorder",
+      "start": "2026-12-02",
+      "end": "2026-12-07",
+      "time": "",
+      "location": "",
+      "items": [
+        {
+          "name": "먼작귀 감옥 수세미 세트",
+          "price": "",
+          "note": "예약판매"
+        }
+      ],
+      "description": "한일DI 먼작귀 감옥 수세미 세트 출시 예정.\n예약판매 기간: 12/2 ~ 12/7\n판매처: 한일DI 네이버 스마트스토어\n인스타 공지: https://www.instagram.com/p/DgbirVNEmoM/",
+      "link": "https://smartstore.naver.com/hanildi/products/13898284602",
+      "image": "https://cdn.imagetourls.com/uploads/tyImg/XDwnVOSw.png",
+      "shopIds": [
+        "shop_mxcmt9gz61s5"
+      ]
+    },
+    {
+      "id": "ev_mxcmt9h0ieps",
+      "title": "[롯데시네마] 먼작귀 플로킹 랜덤 피규어 출시",
+      "type": "release",
+      "start": "2026-12-02",
+      "end": "",
+      "time": "",
+      "location": "롯데시네마 매점",
+      "items": [
+        {
+          "name": "먼작귀 플로킹 랜덤 피규어",
+          "price": "",
+          "note": "랜덤 · 미니 사이즈"
+        }
+      ],
+      "description": "롯데시네마 먼작귀 플로킹 랜덤 피규어 출시. 보들보들~ 미니 사이즈의 귀여운 먼작귀 피규어!\n※ 판매 시작일 미표기 → 공지일(12/2)로 임시 입력. 가격·판매 극장·구성은 롯데시네마 이벤트 페이지 확인.",
+      "link": "https://www.lottecinema.co.kr/NLCHS/Event/EventTemplateInfo?eventId=201010050526070",
+      "image": "https://cf.lottecinema.co.kr//Media/Event/b606a7fa51a746148c123fe1faee6719.jpg",
+      "shopIds": [
+        "shop_mwevxnwqvi48"
+      ]
+    },
+    {
+      "id": "ev_mxcmt9h0xiop",
+      "title": "[에버랜드 × 먼작귀] 홀리데이 위시 굿즈 1차",
+      "type": "release",
+      "start": "2026-12-03",
+      "end": "",
+      "time": "",
+      "location": "캐리비안 베이: 나비오샵",
+      "items": [
+        {
+          "name": "먼작귀 국내 라이선스 상품 (100여 종)",
+          "price": "",
+          "note": ""
+        }
+      ],
+      "description": "에버랜드 × 먼작귀 '홀리데이 위시' 콜라보 굿즈 1차 판매.\n상품: 먼작귀 국내 라이선스 상품 100여 종\n판매 시작: 2026.12.03 ~\n매장: 캐리비안 베이 나비오샵\n\n[상품 구매 유의 사항]\n· 먼작귀 오리지널 상품은 1인당 상품별 최대 1개 (동일 품목 기준)\n· 오리지널 상품은 모두 한정 수량, 재고에 따라 일 판매 수량 제한·조기 종료 가능\n· 운영·입고 상황에 따라 상품 종류와 판매 일정 변동 가능\n· 매장별 운영시간은 에버랜드 앱 참고",
+      "link": "https://www.everland.com/everland/home/main",
+      "image": "https://www.everland.com/contents/ia/contents/banner/3d26b2ae856b4525adc6ff9eb038cc21.jpg",
+      "shopIds": [
+        "shop_mwvjpfaadc4j"
+      ]
+    },
+    {
+      "id": "ev_mxcmt9h0mzvo",
+      "title": "[일본 치이카와마켓] 12/4 잡화 신상",
+      "type": "release",
+      "start": "2026-12-04",
+      "end": "",
+      "time": "",
+      "location": "",
+      "items": [
+        {
+          "name": "시계 달린 방수 타이머 (치이카와·하치와레·우사기)",
+          "price": "2,200엔",
+          "note": "품절(캡처 시점)"
+        },
+        {
+          "name": "디지털 스케일 2kg (치이카와·하치와레·우사기)",
+          "price": "3,300엔",
+          "note": ""
+        },
+        {
+          "name": "카드다스 치이카와 (전 30종) 1BOX 20팩",
+          "price": "4,400엔",
+          "note": "품절(캡처 시점)"
+        },
+        {
+          "name": "시링 핀즈 (전 8종) 1BOX 8개입",
+          "price": "4,400엔",
+          "note": ""
+        },
+        {
+          "name": "mitamemo 북클립 2 (전 8종) 1BOX 8개입",
+          "price": "4,400엔",
+          "note": "품절(캡처 시점)"
+        },
+        {
+          "name": "모아서 씰껌 (전 50종) 1BOX 20팩",
+          "price": "2,200엔",
+          "note": ""
+        },
+        {
+          "name": "규규 소접시 (치이카와 / 하치와레 / 우사기 / 모몽가)",
+          "price": "각 1,430엔",
+          "note": "품절(캡처 시점)"
+        },
+        {
+          "name": "규규 밥공기 (치이카와 / 하치와레 / 우사기 / 모몽가)",
+          "price": "각 1,760엔",
+          "note": "품절(캡처 시점)"
+        },
+        {
+          "name": "트윈GT·GK 캡리스 Web 오더 팩 (후루혼야 / 라코 / 시사 / 쿠리만주)",
+          "price": "각 3,850엔",
+          "note": "품절(캡처 시점)"
+        },
+        {
+          "name": "오니기리 팩과 봉투",
+          "price": "440엔",
+          "note": ""
+        },
+        {
+          "name": "2way 토트백",
+          "price": "2,177엔",
+          "note": "품절(캡처 시점)"
+        },
+        {
+          "name": "냅색",
+          "price": "1,297엔",
+          "note": "품절(캡처 시점)"
+        },
+        {
+          "name": "슈즈 케이스",
+          "price": "1,297엔",
+          "note": "품절(캡처 시점)"
+        },
+        {
+          "name": "킨차쿠(복주머니) S 3장 세트",
+          "price": "1,650엔",
+          "note": "품절(캡처 시점)"
+        },
+        {
+          "name": "레저시트 S",
+          "price": "880엔",
+          "note": "품절(캡처 시점)"
+        }
+      ],
+      "description": "일본 치이카와마켓(온라인) 12/4 잡화 신상.\n타이머·스케일 등 생활잡화, 카드다스·씰껌 등 BOX 상품, 시링 핀즈·북클립2, 규규 식기, 트윈 펜, 가방·파우치류.\n· 가격은 모두 세금 포함\n· 비고의 '품절'은 캡처 시점 기준 (재입고 가능)\n※ 상품명은 일본어 원제를 한국어로 옮긴 것 (정확한 명칭은 치이카와마켓 확인)",
+      "link": "https://chiikawamarket.jp/collections/20261204",
+      "image": "https://cdn.imagetourls.com/uploads/tyImg/10sGA0sXE.png",
+      "shopIds": [
+        "shop_mweq59d700vv"
+      ]
+    },
+    {
+      "id": "ev_mxcmt9h0dda3",
+      "title": "[치이카와랜드] 클리닉 2탄 입점 티켓 추첨 응모",
+      "type": "lottery",
+      "start": "2026-12-04",
+      "end": "2026-12-06",
+      "time": "12/4 10:00 ~ 12/6 23:59",
+      "location": "LINE 앱 (치이카와랜드 공식 계정)",
+      "items": [],
+      "description": "치이카와 클리닉 2탄 신상품(12/11 발매) 치이카와랜드 입점 티켓.\n※ LINE 앱 사전 예약 (신청/수령/입장 모두 LINE 필수)\n※ 입장 예약은 혼잡 방지용이며, 상품 구매 및 노벨티 증정을 보장하지 않음\n※ 미취급 매장: TOKYO Station, 나고야 PARCO, 히로시마 PARCO, 센다이 PARCO\n\n[1. 추첨 응모]\n· 응모 기간: 12/4(금) 10:00 ~ 12/6(일) 23:59\n· 당첨 발표: 12/7(월) 중 (응모 페이지 '마이티켓'에서 확인)\n\n[예약 대상 매장 및 기간] (★: 대상 구역 15분 교체제)\n· ★하라주쿠점: 12/11(금) ~ 12/12(토) 종일\n· 소라마치점: 12/11(금) ~ 12/13(일) 종일\n· ★요코하마점: 12/11(금) ~ 12/13(일) 종일\n· ★신주쿠점: 12/11(금) ~ 12/14(월) 14:00까지\n· ★이케부쿠로 PARCO점: 12/11(금) ~ 12/14(월) 14:00까지\n· ★고시가야 레이크타운점: 12/11(금) ~ 12/14(월) 종일\n· 오사카 우메다점: 12/11(금) ~ 12/16(수) 종일\n· ★교토 시조카와라마치점: 12/11(금) ~ 12/13(일) 종일\n· 신사이바시 PARCO점: 12/11(금) ~ 12/13(일) 종일\n· ★가나자와 포라스점: 12/11(금) ~ 12/13(일) 종일\n· 삿포로 PARCO점: 12/11(금) ~ 12/15(화) 종일\n· ★후쿠오카 PARCO점: 12/11(금) ~ 12/14(월) 14:00까지\n\n[주요 주의사항]\n· 각 일자·1매장당 1회만 신청 가능 (동일인 중복 신청, 양도·판매, 스크린샷 입장 불가)\n· 입장 안내 시작 5분 전 LINE으로 QR코드 발송 → 지정 대기 장소에서 정리번호순 대기\n· 입장 시작 시간으로부터 30분 후 QR코드 만료 (예: 11:15 입장 → 11:45 만료)\n· 티켓 1장당 계산 1회, 본인 1명만 입장 (초등학생 이하/개조자 1명 동반 가능하나 개수 제한 상품 구매 불가)\n· 티켓 화면 조작은 스태프가 직접 진행",
+      "link": "https://line.me/R/ti/p/@786sasix",
+      "image": "https://cdn.imagetourls.com/uploads/tyImg/lDccRhcL.png",
+      "shopIds": [
+        "shop_mxcmt9gzonmt"
+      ]
+    },
+    {
+      "id": "ev_mxcmt9h0sjb8",
+      "title": "[대원미디어] 먼작귀 글리터 다이컷 마스킹테이프 재입고",
+      "type": "restock",
+      "start": "2026-12-04",
+      "end": "",
+      "time": "16:00",
+      "location": "",
+      "items": [
+        {
+          "name": "먼작귀 글리터 다이컷 마스킹테이프 (리본 / 기본)",
+          "price": "6,500원",
+          "note": "배송비 2,500원"
+        }
+      ],
+      "description": "대원미디어 네이버 스토어 12/4 오후 4시 재입고 — 먼작귀 글리터 다이컷 마스킹테이프 2종 (콩눈 리본 / 기본).\n그 외 재입고된 상품도 있으니 스토어에서 확인.",
+      "link": "https://brand.naver.com/daewonmedia/category/95ce9597cc5a4c9a9159eb5373cd832c?cp=1",
+      "image": "https://cdn.imagetourls.com/uploads/tyImg/13uZnLN6m.png",
+      "shopIds": [
+        "shop_mxcmt9gzypud"
+      ]
+    },
+    {
+      "id": "ev_mxcmt9h0ivda",
+      "title": "[미니소] 치이카와 블루 앤 화이트 테일즈 컬렉션 국내 입고",
+      "type": "release",
+      "start": "2026-12-06",
+      "end": "",
+      "time": "매장별 상이 (미니소 인스타 스토리 확인)",
+      "location": "국내 미니소 매장",
+      "items": [
+        {
+          "name": "블루&화이트 컬렉션 리스 펜던트 시리즈 (치이카와 / 하치와레 / 우사기 / 모몽가)",
+          "price": "23,900원",
+          "note": ""
+        },
+        {
+          "name": "블루&화이트 컬렉션 테일 코인 지갑 시리즈 (치이카와 / 하치와레 / 우사기 / 모몽가)",
+          "price": "19,900원",
+          "note": ""
+        }
+      ],
+      "description": "미니소 신상품 [블루 앤 화이트 테일즈 컬렉션] 국내 출시 예정.\n블루 앤 화이트 컨셉으로 화이트 크리스마스를 연상시키는 치이카와 컬렉션. 치이카와와 친구들이 새 겨울 옷을 입고 포근한 겨울 분위기를 담음.\n매장별 출시 일정은 미니소 공식 인스타 스토리에서 확인.\n국내 매장 입고: 12/6\n※ 매장별 입고 시기 및 제품 상이. 실시간 현황은 스토리 또는 매장에서 확인.",
+      "link": "https://www.instagram.com/miniso_friends_kr/",
+      "image": "https://cdn.imagetourls.com/uploads/tyImg/0tCwOnha.png",
+      "shopIds": [
+        "shop_mxcmt9gz06hm"
+      ]
+    },
+    {
+      "id": "ev_mxcmt9h0jfda",
+      "title": "[치이카와랜드] 클리닉 2탄 입점 티켓 2차 선착순 예약",
+      "type": "preorder",
+      "start": "2026-12-07",
+      "end": "2026-12-09",
+      "time": "매일 20:00~",
+      "location": "LINE 앱 (치이카와랜드 공식 계정)",
+      "items": [],
+      "description": "치이카와 클리닉 2탄 신상품(12/11 발매) 치이카와랜드 입점 티켓.\n※ LINE 앱 사전 예약 (신청/수령/입장 모두 LINE 필수)\n※ 입장 예약은 혼잡 방지용이며, 상품 구매 및 노벨티 증정을 보장하지 않음\n※ 미취급 매장: TOKYO Station, 나고야 PARCO, 히로시마 PARCO, 센다이 PARCO\n\n[2. 2차 선착순 예약] (빈자리 발생 시 진행)\n· 12/7(월) 20:00~: 삿포로 PARCO / 후쿠오카 PARCO\n· 12/8(화) 20:00~: 교토 시조카와라마치 / 오사카 우메다 / 신사이바시 PARCO / 가나자와 포라스\n· 12/9(수) 20:00~: 하라주쿠 / 소라마치 / 요코하마 / 신주쿠 / 이케부쿠로 PARCO / 고시가야 레이크타운\n\n[예약 대상 매장 및 기간] (★: 대상 구역 15분 교체제)\n· ★하라주쿠점: 12/11(금) ~ 12/12(토) 종일\n· 소라마치점: 12/11(금) ~ 12/13(일) 종일\n· ★요코하마점: 12/11(금) ~ 12/13(일) 종일\n· ★신주쿠점: 12/11(금) ~ 12/14(월) 14:00까지\n· ★이케부쿠로 PARCO점: 12/11(금) ~ 12/14(월) 14:00까지\n· ★고시가야 레이크타운점: 12/11(금) ~ 12/14(월) 종일\n· 오사카 우메다점: 12/11(금) ~ 12/16(수) 종일\n· ★교토 시조카와라마치점: 12/11(금) ~ 12/13(일) 종일\n· 신사이바시 PARCO점: 12/11(금) ~ 12/13(일) 종일\n· ★가나자와 포라스점: 12/11(금) ~ 12/13(일) 종일\n· 삿포로 PARCO점: 12/11(금) ~ 12/15(화) 종일\n· ★후쿠오카 PARCO점: 12/11(금) ~ 12/14(월) 14:00까지\n\n[주요 주의사항]\n· 각 일자·1매장당 1회만 신청 가능 (동일인 중복 신청, 양도·판매, 스크린샷 입장 불가)\n· 입장 안내 시작 5분 전 LINE으로 QR코드 발송 → 지정 대기 장소에서 정리번호순 대기\n· 입장 시작 시간으로부터 30분 후 QR코드 만료 (예: 11:15 입장 → 11:45 만료)\n· 티켓 1장당 계산 1회, 본인 1명만 입장 (초등학생 이하/개조자 1명 동반 가능하나 개수 제한 상품 구매 불가)\n· 티켓 화면 조작은 스태프가 직접 진행",
+      "link": "https://line.me/R/ti/p/@786sasix",
+      "image": "https://cdn.imagetourls.com/uploads/tyImg/lDccRhcL.png",
+      "shopIds": [
+        "shop_mxcmt9gzonmt"
+      ]
+    },
+    {
+      "id": "ev_mxcmt9h0g2gr",
+      "title": "[극장판 치이카와] 롯데시네마 Special Art Card 증정",
+      "type": "etc",
+      "start": "2026-12-10",
+      "end": "2026-12-23",
+      "time": "",
+      "location": "롯데시네마 진행 극장 60곳 (설명 참고)",
+      "items": [
+        {
+          "name": "Special Art Card",
+          "price": "",
+          "note": "선착순 증정"
+        }
+      ],
+      "description": "극장판 치이카와: 인어 섬의 비밀 — 특별하게 관람하는 방법. 관람고객 대상 Special Art Card 선착순 배포.\n이벤트 기간: 12/10(목) ~ 12/23(수)\n대상: 당일 관람 후 티켓 매표소/매점 인증 고객\n\n진행 영화관 (60곳):\n· 서울: 가산디지털, 건대입구, 김포공항, 노원, 도곡, 독산, 서울대입구, 신도림, 신림, 에비뉴엘(명동), 영등포, 용산, 월드타워, 은평(롯데몰), 청량리, 홍대입구\n· 경기: 광교, 광명아울렛, 구리아울렛, 동탄, 병점, 부천(신중동역), 산본피트인, 성남중앙(신흥역), 수원(수원역), 수지, 시흥장현, 안산(롯데마트), 안양일번가, 용인기흥, 위례, 파주운정, 판교(창조경제밸리), 평촌(범계역)\n· 인천: 검단아라, 부평갈산, 부평역사, 인천아시아드\n· 대전: 대전(백화점), 대전센트럴\n· 충청: 청주용암\n· 광주: 광주(백화점), 수완(아울렛)\n· 전라: 군산몰, 전주(백화점)\n· 경상: 김해부원, 진주혁신(롯데몰), 진해, 창원\n· 부산: 광복, 동래, 부산본점, 센텀시티\n· 대구: 대구광장, 대구율하, 동성로, 상인\n· 울산: 울산(백화점)\n· 강원: 원주무실\n· 제주: 제주연동",
+      "link": "https://www.lottecinema.co.kr/NLCHS/Event/EventTemplateInfo?eventId=201010016926885",
+      "image": "https://cdn.imagetourls.com/uploads/tyImg/JQvEohxe.png",
+      "shopIds": [
+        "shop_mwevxnwqvi48"
+      ]
+    },
+    {
+      "id": "ev_mxcmt9h05z2b",
+      "title": "[극장판 치이카와] CGV TTT 2탄 증정",
+      "type": "etc",
+      "start": "2026-12-10",
+      "end": "",
+      "time": "",
+      "location": "CGV 진행 극장 (공지 확인)",
+      "items": [
+        {
+          "name": "TTT(Tiny Tiny Ticket) 2탄",
+          "price": "",
+          "note": "현장 증정"
+        }
+      ],
+      "description": "극장판 치이카와: 인어 섬의 비밀 CGV TTT 2탄 증정, 12/10부터.\n※ 증정 극장·수량·조건은 CGV 이벤트 페이지 확인.",
+      "link": "https://cgv.co.kr/evt/eventDetail?evntNo=202612042171",
+      "image": "https://cdn.imagetourls.com/uploads/tyImg/10cWu66sy.png",
+      "shopIds": [
+        "shop_mwevxnwqixm1"
+      ]
+    },
+    {
+      "id": "ev_mxcmt9h0msm2",
+      "title": "[맥도날드] 먼작귀 해피밀 콜라보",
+      "type": "release",
+      "start": "2026-12-10",
+      "end": "",
+      "time": "",
+      "location": "국내 맥도날드 매장",
+      "items": [
+        {
+          "name": "해피밀 먼작귀 장난감",
+          "price": "",
+          "note": "해피밀 구매 시 증정"
+        }
+      ],
+      "description": "맥도날드 × 먼작귀 해피밀 콜라보, 12/10 시작.\n세부 구성·기간·증정 방식은 맥도날드 공식 인스타 @mcdonalds_kr 확인.",
+      "link": "https://www.instagram.com/mcdonalds_kr/",
+      "image": "https://cdn.imagetourls.com/uploads/tyImg/2l4qh9Lo.png",
+      "shopIds": [
+        "shop_mxcmt9gz6mbu"
+      ]
+    },
+    {
+      "id": "ev_mxcmt9h0rxgr",
+      "title": "[일본 치이카와마켓] 치이카와 클리닉 제2탄 굿즈 발매",
+      "type": "release",
+      "start": "2026-12-11",
+      "end": "",
+      "time": "11:00",
+      "location": "",
+      "items": [
+        {
+          "name": "이 친구들 마스코트 · 치이카와",
+          "price": "1,540엔",
+          "note": "歯なみんなのマスコット"
+        },
+        {
+          "name": "이 친구들 마스코트 · 하치와레",
+          "price": "1,540엔",
+          "note": ""
+        },
+        {
+          "name": "이 친구들 마스코트 · 우사기",
+          "price": "1,540엔",
+          "note": ""
+        },
+        {
+          "name": "이 친구들 마스코트 · 모몽가",
+          "price": "1,540엔",
+          "note": ""
+        },
+        {
+          "name": "이 친구들 마스코트 · 쿠리만주",
+          "price": "1,540엔",
+          "note": ""
+        },
+        {
+          "name": "이 친구들 마스코트 · 시사",
+          "price": "1,540엔",
+          "note": ""
+        },
+        {
+          "name": "이 친구들 마스코트 · 라코",
+          "price": "1,540엔",
+          "note": ""
+        },
+        {
+          "name": "이 친구들 마스코트 · 후루혼야",
+          "price": "1,540엔",
+          "note": ""
+        },
+        {
+          "name": "이 친구들 마스코트 · 포셰트의 갑옷씨",
+          "price": "1,540엔",
+          "note": ""
+        },
+        {
+          "name": "GPSBOX 간호사가 돼 버렸다…! 도움 피규어 컬렉션 Vol.1 (전 4종)",
+          "price": "1,650엔~",
+          "note": ""
+        },
+        {
+          "name": "엑스레이다몽! 빛나는 3D 마그넷 (치이카와 / 하치와레 / 우사기)",
+          "price": "각 1,650엔",
+          "note": "レントゲンだもん!光る3Dマグネット"
+        },
+        {
+          "name": "다같이 닦자 이 친구들 멀티 스탠드 (치이카와 / 하치와레 / 우사기)",
+          "price": "각 1,430엔",
+          "note": ""
+        },
+        {
+          "name": "내장 이것저것 참 마커 (치이카와·라코·투구벌레 / 하치와레·모몽가·후루혼야 / 우사기·쿠리만주·시사)",
+          "price": "각 1,100엔",
+          "note": "3개 세트"
+        },
+        {
+          "name": "트레이딩 살짝 한마디 코멘트 미니 키홀더 (전 11종)",
+          "price": "550엔~",
+          "note": ""
+        },
+        {
+          "name": "트레이딩 슬라이더 파우치 (전 6종)",
+          "price": "660엔~",
+          "note": ""
+        },
+        {
+          "name": "봉봉드롭 실 (간호사 모두 / 몸의 이것저것)",
+          "price": "각 550엔",
+          "note": ""
+        },
+        {
+          "name": "펜 & 칫솔 파우치 (이를 닦자)",
+          "price": "1,650엔",
+          "note": ""
+        },
+        {
+          "name": "릴 달린 키케이스 (간호사 모두 / 약봉투)",
+          "price": "각 1,980엔",
+          "note": ""
+        },
+        {
+          "name": "포켓터블 에코백 (간호사 모두 / 내장 이것저것)",
+          "price": "각 1,650엔",
+          "note": ""
+        },
+        {
+          "name": "3장 세트 타월 (닥터 우사기 / 간호사 모두)",
+          "price": "각 1,210엔",
+          "note": ""
+        },
+        {
+          "name": "다이컷 마스킹테이프 (간호사 모두 / 이 친구들)",
+          "price": "각 605엔",
+          "note": ""
+        },
+        {
+          "name": "먹는 게 즐거운 밥공기 & 렌게 세트",
+          "price": "2,420엔",
+          "note": ""
+        },
+        {
+          "name": "적당히 음주할 때의 스테인리스 텀블러",
+          "price": "2,750엔",
+          "note": ""
+        },
+        {
+          "name": "종이컵 같은 멜라민컵 (이 친구들)",
+          "price": "1,100엔",
+          "note": ""
+        },
+        {
+          "name": "엑스레이 렌티큘러 키홀더 (치이카와 / 하치와레 / 우사기)",
+          "price": "각 880엔",
+          "note": ""
+        },
+        {
+          "name": "아크릴 참 세트 (이 친구들 / 내장 친구들)",
+          "price": "각 2,090엔",
+          "note": ""
+        }
+      ],
+      "description": "치이카와 클리닉 제2탄 굿즈, 일본 치이카와마켓에서 12/11(금) 11:00 판매 시작.\n이(치아) 모양 마스코트 9종, 엑스레이 3D 마그넷, 멀티 스탠드, 내장 참 마커, 트레이딩 굿즈, 파우치·키케이스·에코백·타월·식기 등.\n· 가격은 모두 세금 포함\n· 팬카페 정보: 예약 상품은 수주생산으로 4월 중 배송 예정, 메지루시 액세서리도 확정, 밀렸던 쿠지도 출시 예정\n※ 상품명은 일본어 원제를 한국어로 옮긴 것 (정확한 명칭은 치이카와마켓 확인)",
+      "link": "https://chiikawamarket.jp/collections/20261211",
+      "image": "",
+      "shopIds": [
+        "shop_mweq59d700vv"
+      ]
+    },
+    {
+      "id": "ev_mxcmt9h0aysa",
+      "title": "[파레드 프라이즈] 치이카와 후와후와 쿠션",
+      "type": "release",
+      "start": "2026-12-11",
+      "end": "2026-12-20",
+      "time": "12월 중순 순차 전개",
+      "location": "일본 게임센터 (프라이즈)",
+      "items": [
+        {
+          "name": "후와후와 쿠션 · 블루 (치이카와)",
+          "price": "",
+          "note": "약 W40cm"
+        },
+        {
+          "name": "후와후와 쿠션 · 퍼플 (우사기)",
+          "price": "",
+          "note": "약 W40cm"
+        }
+      ],
+      "description": "치이카와 후와후와(폭신폭신) 쿠션. 부드러워서 안는 느낌이 최고! 그림 부분 엠보싱 가공.\n전 2종 (블루 / 퍼플), 사이즈 약 W40cm.\n크레인게임 등 프라이즈 경품 (판매 상품 아님)\n2026년 12월 중순부터 순차 전개 예정 (정확한 날짜 미정 → 12/11~12/20로 입력).",
+      "link": "https://www.parade-inc.net/products/p261204",
+      "image": "https://www.parade-inc.net/wp-parade/wp-content/uploads/2026/11/chiikawa_fuwafuwa_cushion_02-1-1.jpg",
+      "shopIds": [
+        "shop_mxcmt9gz0f6i"
+      ]
+    },
+    {
+      "id": "ev_mxcmt9h0ndtj",
+      "title": "[파레드 프라이즈] 극장판 치이카와 인어섬의 비밀 유라유라 솔라 (재판)",
+      "type": "restock",
+      "start": "2026-12-11",
+      "end": "2026-12-20",
+      "time": "12월 중순 순차 전개",
+      "location": "일본 게임센터 (프라이즈)",
+      "items": [
+        {
+          "name": "유라유라 솔라 (전 8종)",
+          "price": "",
+          "note": "약 H10~12cm · 섬 의상 버전"
+        }
+      ],
+      "description": "빛에 반응해 흔들흔들 움직이는 솔라 피규어. 치이카와들이 섬 의상을 입은 전 8종이 재등장!\n사이즈 약 H10~12cm. 2026년 8월 초판, 2026년 12월 재판.\n크레인게임 등 프라이즈 경품 (판매 상품 아님)\n2026년 12월 중순부터 순차 전개 예정 (정확한 날짜 미정 → 12/11~12/20로 입력).",
+      "link": "https://www.parade-inc.net/products/p260803",
+      "image": "https://www.parade-inc.net/wp-parade/wp-content/uploads/2026/08/chiikawa_movie_yurayurasoler_1.jpg",
+      "shopIds": [
+        "shop_mxcmt9gz0f6i"
+      ]
+    },
+    {
+      "id": "ev_mxcmt9h0rizt",
+      "title": "[치이카와랜드] 클리닉 2탄 신상품 입점 예약 기간",
+      "type": "etc",
+      "start": "2026-12-11",
+      "end": "2026-12-16",
+      "time": "매장별 상이 (설명 참고)",
+      "location": "일본 치이카와랜드 12개 매장",
+      "items": [],
+      "description": "치이카와 클리닉 2탄 신상품(12/11 발매) 치이카와랜드 입점 티켓.\n※ LINE 앱 사전 예약 (신청/수령/입장 모두 LINE 필수)\n※ 입장 예약은 혼잡 방지용이며, 상품 구매 및 노벨티 증정을 보장하지 않음\n※ 미취급 매장: TOKYO Station, 나고야 PARCO, 히로시마 PARCO, 센다이 PARCO\n\n[예약 대상 매장 및 기간] (★: 대상 구역 15분 교체제)\n· ★하라주쿠점: 12/11(금) ~ 12/12(토) 종일\n· 소라마치점: 12/11(금) ~ 12/13(일) 종일\n· ★요코하마점: 12/11(금) ~ 12/13(일) 종일\n· ★신주쿠점: 12/11(금) ~ 12/14(월) 14:00까지\n· ★이케부쿠로 PARCO점: 12/11(금) ~ 12/14(월) 14:00까지\n· ★고시가야 레이크타운점: 12/11(금) ~ 12/14(월) 종일\n· 오사카 우메다점: 12/11(금) ~ 12/16(수) 종일\n· ★교토 시조카와라마치점: 12/11(금) ~ 12/13(일) 종일\n· 신사이바시 PARCO점: 12/11(금) ~ 12/13(일) 종일\n· ★가나자와 포라스점: 12/11(금) ~ 12/13(일) 종일\n· 삿포로 PARCO점: 12/11(금) ~ 12/15(화) 종일\n· ★후쿠오카 PARCO점: 12/11(금) ~ 12/14(월) 14:00까지\n\n[주요 주의사항]\n· 각 일자·1매장당 1회만 신청 가능 (동일인 중복 신청, 양도·판매, 스크린샷 입장 불가)\n· 입장 안내 시작 5분 전 LINE으로 QR코드 발송 → 지정 대기 장소에서 정리번호순 대기\n· 입장 시작 시간으로부터 30분 후 QR코드 만료 (예: 11:15 입장 → 11:45 만료)\n· 티켓 1장당 계산 1회, 본인 1명만 입장 (초등학생 이하/개조자 1명 동반 가능하나 개수 제한 상품 구매 불가)\n· 티켓 화면 조작은 스태프가 직접 진행",
+      "link": "https://line.me/R/ti/p/@786sasix",
+      "image": "https://cdn.imagetourls.com/uploads/tyImg/lDccRhcL.png",
+      "shopIds": [
+        "shop_mxcmt9gzonmt"
+      ]
+    },
+    {
+      "id": "ev_mxcmt9h0rrds",
+      "title": "[일본 치이카와마켓] 12/18 신상 발매",
+      "type": "release",
+      "start": "2026-12-18",
+      "end": "",
+      "time": "11:00",
+      "location": "",
+      "items": [
+        {
+          "name": "마스코트 세트 (복의 신 쿠리만주·오카메)",
+          "price": "3,080엔",
+          "note": ""
+        },
+        {
+          "name": "상냥해진 우사기와 부적 세트",
+          "price": "2,750엔",
+          "note": ""
+        },
+        {
+          "name": "러버 스트랩 키홀더 (치이카와 / 하치와레 / 우사기 / 모몽가 / 쿠리만주 / 라코 / 시사 / 후루혼야)",
+          "price": "각 770엔",
+          "note": ""
+        },
+        {
+          "name": "치이프라 치이카와와 자전거",
+          "price": "1,650엔",
+          "note": "12/18 선행 예약 · 12/25 발매"
+        },
+        {
+          "name": "치이프라 하치와레와 자전거",
+          "price": "1,980엔",
+          "note": "12/18 선행 예약 · 12/25 발매"
+        }
+      ],
+      "description": "일본 치이카와마켓 12/18(금) 11시 신상 판매.\n복 & 저주 같은 마스코트 등장, 「치이프라」 치이카와와 / 하치와레와 자전거 사전 예약 판매도 시작 (12/25 발매).\n· 가격은 모두 세금 포함\n※ 상품명은 일본어 원제를 한국어로 옮긴 것\n출처: 치이카와마켓 공식 X",
+      "link": "https://chiikawamarket.jp/",
+      "image": "https://chiikawamarket.jp/cdn/shop/files/20261218___banner.png?v=1796360607&width=672",
+      "shopIds": [
+        "shop_mweq59d700vv"
+      ]
+    },
+    {
+      "id": "ev_mxcmt9h0kyv3",
+      "title": "[Talking] 치이카와 옷·가방 신상 9종",
+      "type": "release",
+      "start": "2026-12-18",
+      "end": "",
+      "time": "치이카와마켓 11:00 / Talking 온라인 12:00",
+      "location": "치이카와마켓·치이카와랜드·POP UP STORE·키디랜드 일부 매장",
+      "items": [
+        {
+          "name": "하프집 스웨트 DAILY LIFE (화이트, M·L)",
+          "price": "6,600엔",
+          "note": "자수 심플 시리즈"
+        },
+        {
+          "name": "하프집 스웨트 트리오 (모쿠그레이, M·L)",
+          "price": "6,600엔",
+          "note": "자수"
+        },
+        {
+          "name": "자수 티셔츠 · 치이카와 (화이트, M·L·XL)",
+          "price": "3,850엔",
+          "note": "이름 글자 사이에 얼굴"
+        },
+        {
+          "name": "자수 티셔츠 · 하치와레 (네이비, M·L·XL)",
+          "price": "3,850엔",
+          "note": ""
+        },
+        {
+          "name": "자수 티셔츠 · 우사기 (브라운, M·L·XL)",
+          "price": "3,850엔",
+          "note": ""
+        },
+        {
+          "name": "미니 백팩 트리오 (블랙)",
+          "price": "5,500엔",
+          "note": "CHIIKAWA 패치"
+        },
+        {
+          "name": "프린트 티셔츠 · 행성 TIME FLIES (블랙, M·L·XL)",
+          "price": "3,850엔",
+          "note": ""
+        },
+        {
+          "name": "프린트 티셔츠 · TIME 우사기 (화이트, M·L·XL)",
+          "price": "3,850엔",
+          "note": ""
+        }
+      ],
+      "description": "Talking 치이카와 의류·가방 신상 (2026.12.18 발매). 가격은 모두 세금 포함.\n\n[취급처]\n· 치이카와마켓(온라인스토어) 11:00 발매\n· 치이카와랜드: 하라주쿠/오사카 우메다/후쿠오카 PARCO/교토 시조카와라마치/TOKYO Station/도쿄 스카이트리타운·소라마치/나고야 PARCO/센다이 PARCO/삿포로 PARCO/요코하마/히로시마 PARCO/신사이바시 PARCO/신주쿠/가나자와 포라스/이케부쿠로 PARCO/고시가야 레이크타운\n· 치이카와 POP UP STORE: 0%NAHA(~2/14), 미토 엑셀 본관(12/4~12/20), 마루이 패밀리 미조노구치(12/11~1/10), 이온몰 시모다(12/11~12/27), 이온몰 사노신토시(12/11~12/27), 이온몰 기사라즈(12/16~12/27), 다카사키 다카시마야(12/16~1/4), 이온몰 신리후(12/18~1/5), 긴테쓰백화점 나라점(12/18~1/4), 소고 오미야점(12/18~1/12)\n· Talking(온라인스토어) 12:00 발매\n· 키디랜드 치이카와 굿즈 취급 매장 (매장별 상이), 전국 일부 팬시숍\n※ 매장 상황에 따라 구매 제한 수 변경 가능.\n※ 카페 정리글 기준 9종이나 캡처로 확인된 것은 8종.",
+      "link": "https://chiikawamarket.jp/",
+      "image": "https://cdn.imagetourls.com/uploads/tyImg/1eTRK6dUb.png",
+      "shopIds": [
+        "shop_mxcmt9gzyuwc"
+      ]
+    },
+    {
+      "id": "ev_mxcmt9h06wvo",
+      "title": "[에버랜드 × 먼작귀] 홀리데이 위시 굿즈 2차",
+      "type": "release",
+      "start": "2026-12-19",
+      "end": "",
+      "time": "",
+      "location": "캐리비안 베이: 나비오샵 / 에버랜드: 그랜드엠포리엄, 메모리얼샵",
+      "items": [
+        {
+          "name": "먼작귀 오리지널 판다 인형 & 키링 (6종)",
+          "price": "",
+          "note": "1인 상품별 1개 · 한정 수량"
+        },
+        {
+          "name": "먼작귀 오리지널 유원지 인형 & 키링 (7종)",
+          "price": "",
+          "note": "1인 상품별 1개 · 한정 수량"
+        }
+      ],
+      "description": "에버랜드 × 먼작귀 '홀리데이 위시' 콜라보 굿즈 2차 판매.\n상품: 먼작귀 오리지널 상품 — 판다 인형 & 키링 6종, 유원지 인형 & 키링 7종\n판매 시작: 2026.12.19 ~\n매장: 캐리비안 베이 나비오샵, 에버랜드 그랜드엠포리엄·메모리얼샵\n\n[상품 구매 유의 사항]\n· 먼작귀 오리지널 상품은 1인당 상품별 최대 1개 (동일 품목 기준)\n· 오리지널 상품은 모두 한정 수량, 재고에 따라 일 판매 수량 제한·조기 종료 가능\n· 운영·입고 상황에 따라 상품 종류와 판매 일정 변동 가능\n· 매장별 운영시간은 에버랜드 앱 참고",
+      "link": "https://www.everland.com/everland/home/main",
+      "image": "https://www.everland.com/contents/ia/contents/banner/3d26b2ae856b4525adc6ff9eb038cc21.jpg",
+      "shopIds": [
+        "shop_mwvjpfaadc4j",
+        "shop_mwvjpfaas2ev"
+      ]
+    },
+    {
+      "id": "ev_mxcmt9h0426k",
+      "title": "[중국] 치이카와 광저우 바이어탄 완샹청 플래그십 스토어 그랜드 오픈",
+      "type": "popup",
+      "start": "2026-12-19",
+      "end": "",
+      "time": "",
+      "location": "중국 광저우 바이어탄 완샹청 (广州白鹅潭万象城)",
+      "items": [],
+      "description": "치이카와 플래그십 스토어 광저우 2호점, 광저우 바이어탄 완샹청점 12/19(토) 그랜드 오픈.\n최신 정보는 중국 치이카와 공식 계정 확인 — 웨이보: chiikawa吉伊卡哇官方微博 / 샤오홍슈: chiikawa吉伊卡哇\n출처: 치이카와 굿즈 공식 X",
+      "link": "",
+      "image": "https://cdn.imagetourls.com/uploads/tyImg/bZFmX13K.png",
+      "shopIds": [
+        "shop_mxcmt9gzr66d"
+      ]
+    },
+    {
+      "id": "ev_mxcmt9h0m40g",
+      "title": "[치이카와 모구모구 본포] 가마쿠라점 신규 오픈",
+      "type": "popup",
+      "start": "2026-12-21",
+      "end": "",
+      "time": "",
+      "location": "일본 가나가와현 가마쿠라",
+      "items": [],
+      "description": "「치이카와 모구모구 본포 가마쿠라점」 2026년 12월 21일(월) 신규 오픈.\n한정 굿즈와 입점 예약 등에 관한 정보는 공식 사이트와 공식 SNS에서 안내 예정.\n공식 사이트: chiikawamogumogu.jp\n출처: 치이카와 모구모구 본포 공식 X",
+      "link": "https://www.chiikawamogumogu.jp/stores/kamakura/",
+      "image": "https://www.chiikawamogumogu.jp/prod/wp-content/uploads/2026/11/kamakura-hero-logo-character.png",
+      "shopIds": [
+        "shop_mxcmt9gzfblk"
+      ]
+    },
+    {
+      "id": "ev_mxcmt9h0tpu4",
+      "title": "[A.P.J.] 치이카와 B6 코믹 먼슬리 다이어리 2027",
+      "type": "release",
+      "start": "2026-12-21",
+      "end": "2026-12-31",
+      "time": "12월 하순 발매",
+      "location": "치이카와랜드, 치이카와마켓, 로프트·핸즈 등 일본 대형 매장, A.P.J. 온라인숍",
+      "items": [
+        {
+          "name": "B6 코믹 먼슬리 다이어리 · 休もうッかァ(쉬자아)",
+          "price": "",
+          "note": "옐로 · 표지 박 가공"
+        },
+        {
+          "name": "B6 코믹 먼슬리 다이어리 · 毛量ッ!!(털 양!!)",
+          "price": "",
+          "note": "핑크 · 표지 박 가공"
+        }
+      ],
+      "description": "치이카와 B6 코믹 먼슬리 다이어리 (Comic Monthly Diary). 대응 기간: 2027년 4월 ~ 2028년 4월.\n표지는 귀여운 박(箔) 가공, 전 2종.\n12월 하순부터 치이카와랜드, 치이카와마켓, 로프트·핸즈 및 기타 대형 매장, A.P.J. 온라인숍(apj-online.com) 등에서 출시 예정 (정확한 날짜 미정 → 12/21~12/31로 입력).",
+      "link": "https://apj-online.com/",
+      "image": "https://cdn.imagetourls.com/uploads/tyImg/16mfnnUt1.png",
+      "shopIds": [
+        "shop_mxcmt9gz3czn"
+      ]
+    },
+    {
+      "id": "ev_mxcmt9h041x9",
+      "title": "[치이카와 모구모구 본포] 후시미·카와고에·오타루점 입점 예약",
+      "type": "preorder",
+      "start": "2026-12-25",
+      "end": "2027-01-11",
+      "time": "방문 전날 20:00부터 선착순",
+      "location": "교토 후시미점 / 카와고에점 / 오타루점",
+      "items": [],
+      "description": "치이카와 모구모구 본포 교토 후시미점·카와고에점·오타루점 입점 예약 시행.\n기간: 2026.12.25(금) ~ 2027.1.11(월) — 이 기간에는 디지털 티켓을 사전에 발급받아야 입점 가능.\n획득 방법: 치이카와 모구모구 본포 LINE 공식 계정에서 매일 방문 전날 20:00부터 선착순.\n· 위 기간 외에는 일반 입장 (티켓 불필요)\n· 디지털 티켓은 1인당 1매 필요. 초등학생 이하 어린이 동반 가능하나 결제는 신청자만 1회\n· 입장은 1인당 하루 1번\n· 입점을 약속하는 것이며, 원하는 상품의 구매를 보장하지 않음\n· 티켓 획득 후 취소 가능 (일정 변경 시 이용)\n※ 기간 외 입장 제한 시 공식 홈페이지·SNS에서 재공지",
+      "link": "https://lin.ee/Di0FUyj",
+      "image": "",
+      "shopIds": [
+        "shop_mxcmt9gz0jwc"
+      ]
+    },
+    {
+      "id": "ev_mxcmt9h0zob5",
+      "title": "[치이카와 크리스마스 마켓] 굿즈 주문 판매 (모든 고객)",
+      "type": "preorder",
+      "start": "2026-12-26",
+      "end": "2027-01-10",
+      "time": "",
+      "location": "",
+      "items": [
+        {
+          "name": "치이카와 크리스마스 마켓 굿즈 (모든 고객 주문)",
+          "price": "",
+          "note": "티켓 없어도 주문 가능"
+        }
+      ],
+      "description": "② 모든 고객 대상 (티켓 없어도 가능)\n기간: 2026.12.26(토) ~ 2027.1.10(일)\n장소: 치이카와 포켓 굿즈 스토어\n주문 상황에 따라 배송이 상당히 늦어질 수 있음.\n\n※ 예약 판매에서 주문 판매(수주생산)로 변경. 접수 종료 후 주문 수량만큼 생산하므로 배송까지 시간이 꽤 걸림 (배송 시기 확인 중).\n자세한 일정은 공식 X @chiikawa_xmas 에서 순차 공지.",
+      "link": "https://contents-abema.com/chiikawa-christmas-market/",
+      "image": "https://contents-abema.com/chiikawa-christmas-market/_astro/983393c9dd0a6a87566690c46d7fbc683f6bc0cc09e5a42b6555ab7355a03d96.webp",
+      "shopIds": [
+        "shop_mwepkj2h8axb"
+      ]
+    },
+    {
+      "id": "ev_mxcmt9h09fgz",
+      "title": "[극장판 치이카와] 팝콘통/컵홀더 증정 상영회",
+      "type": "etc",
+      "start": "2027-01-01",
+      "end": "2027-01-31",
+      "time": "2027년 1월 (날짜 미정)",
+      "location": "상영 극장은 공지 확인",
+      "items": [
+        {
+          "name": "팝콘통 / 컵홀더",
+          "price": "",
+          "note": "증정 상영회"
+        }
+      ],
+      "description": "극장판 치이카와: 인어 섬의 비밀 팝콘통/컵홀더 증정 상영회, 2027년 1월 진행 예정.\n※ 정확한 날짜·극장 미정 → 1월 전체로 임시 입력. 예매는 대원무비 링크에서.\n출처: 대원무비 공식 X @DaewonMovie",
+      "link": "https://litt.ly/daewonmedia_movie",
+      "image": "https://cdn.imagetourls.com/uploads/tyImg/rzQNZgV7.png",
+      "shopIds": [
+        "shop_mxcmt9gza4mu"
+      ]
+    },
+    {
+      "id": "ev_mxcmt9h0i057",
+      "title": "[에버랜드 × 먼작귀] 홀리데이 위시 굿즈 3차",
+      "type": "release",
+      "start": "2027-01-01",
+      "end": "2027-01-31",
+      "time": "2027년 1월 중 (상세 일정 추후 공지)",
+      "location": "캐리비안 베이: 나비오샵 / 에버랜드: 그랜드엠포리엄, 메모리얼샵",
+      "items": [
+        {
+          "name": "에버랜드 한정 상품",
+          "price": "",
+          "note": "상세 추후 공지"
+        }
+      ],
+      "description": "에버랜드 × 먼작귀 '홀리데이 위시' 콜라보 굿즈 3차 판매.\n상품: 에버랜드 한정 상품\n판매 시작: 2027년 1월 중 (상세 일정 추후 공지 → 1월 전체로 임시 입력)\n매장: 캐리비안 베이 나비오샵, 에버랜드 그랜드엠포리엄·메모리얼샵\n\n[상품 구매 유의 사항]\n· 먼작귀 오리지널 상품은 1인당 상품별 최대 1개 (동일 품목 기준)\n· 오리지널 상품은 모두 한정 수량, 재고에 따라 일 판매 수량 제한·조기 종료 가능\n· 운영·입고 상황에 따라 상품 종류와 판매 일정 변동 가능\n· 매장별 운영시간은 에버랜드 앱 참고",
+      "link": "https://www.everland.com/everland/home/main",
+      "image": "https://www.everland.com/contents/ia/contents/banner/3d26b2ae856b4525adc6ff9eb038cc21.jpg",
+      "shopIds": [
+        "shop_mwvjpfaadc4j",
         "shop_mwvjpfaas2ev"
       ]
     }
