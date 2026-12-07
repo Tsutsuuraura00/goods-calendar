@@ -1,6 +1,6 @@
 {
   "siteTitle": "굿즈 발매 캘린더",
-  "updatedAt": "2026-12-07T02:18:30.810Z",
+  "updatedAt": "2026-12-07T02:18:51.654Z",
   "shops": [
     {
       "id": "shop_mwepkj2h8axb",
@@ -1358,22 +1358,6 @@
       "location": "",
       "items": [],
       "description": "사전 예약 고객만 입장. 예약 오픈 11/23(월) 14시. 100% 사전예약제(현장 예약 입장은 원칙적으로 없음). 팝콘D플레이 사전 회원가입 필요. 타임별 수량 소진 시 마감. 만 14세 미만은 보호자 1인과 함께 최대 2인 입장. 퇴장 후 재입장 불가",
-      "link": "https://www.popcondplay.com/",
-      "image": "",
-      "shopIds": [
-        "shop_mwlw6zlc68at"
-      ]
-    },
-    {
-      "id": "ev_mwlw6zlclj1e",
-      "title": "팝업스토어 사전 예약 입장 (2차)",
-      "type": "popup",
-      "start": "2026-12-11",
-      "end": "2027-01-10",
-      "time": "",
-      "location": "",
-      "items": [],
-      "description": "사전 예약 고객만 입장. 예약 오픈 12/7(월) 14시. 100% 사전예약제(현장 예약 입장은 원칙적으로 없음). 팝콘D플레이 사전 회원가입 필요. 타임별 수량 소진 시 마감. 만 14세 미만은 보호자 1인과 함께 최대 2인 입장. 퇴장 후 재입장 불가",
       "link": "https://www.popcondplay.com/",
       "image": "",
       "shopIds": [
