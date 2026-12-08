@@ -1,6 +1,6 @@
 {
   "siteTitle": "굿즈 발매 캘린더",
-  "updatedAt": "2026-12-07T03:31:20.361Z",
+  "updatedAt": "2026-12-08T05:50:21.878Z",
   "shops": [
     {
       "id": "shop_mwepkj2h8axb",
@@ -343,7 +343,7 @@
       "name": "치이카와 광저우 바이어탄 완샹청 플래그십 스토어",
       "kind": "offline",
       "url": "",
-      "address": "중국 광저우 바이어탄 완샹청",
+      "address": "广东省广州市芳村大道中白鹅潭万象城鹅潭坊阅文斋",
       "note": "광저우 2호점 · 웨이보/샤오홍슈 chiikawa吉伊卡哇"
     },
     {
@@ -353,6 +353,22 @@
       "url": "https://www.instagram.com/mcdonalds_kr/",
       "address": "국내 맥도날드 매장",
       "note": "공식 인스타 @mcdonalds_kr"
+    },
+    {
+      "id": "shop_mxea58yz4tfc",
+      "name": "9090 × 치이카와 팝업",
+      "kind": "offline",
+      "url": "https://yz-store.com/ko/pages/9090-chiikawa",
+      "address": "일본·홍콩·상하이·서울",
+      "note": "일본 팝업은 LINE 사전 신청"
+    },
+    {
+      "id": "shop_mxea58yzwe92",
+      "name": "YZ STORE",
+      "kind": "online",
+      "url": "https://yz-store.com/ko/pages/9090-chiikawa",
+      "address": "",
+      "note": "계정 가입 필요"
     }
   ],
   "events": [
@@ -2647,9 +2663,9 @@
       "start": "2026-12-19",
       "end": "",
       "time": "",
-      "location": "중국 광저우 바이어탄 완샹청 (广州白鹅潭万象城)",
+      "location": "중국 광저우 바이어탄 완샹청 (白鹅潭万象城) 鹅潭坊 阅文斋",
       "items": [],
-      "description": "치이카와 플래그십 스토어 광저우 2호점, 광저우 바이어탄 완샹청점 12/19(토) 그랜드 오픈.\n최신 정보는 중국 치이카와 공식 계정 확인 — 웨이보: chiikawa吉伊卡哇官方微博 / 샤오홍슈: chiikawa吉伊卡哇\n출처: 치이카와 굿즈 공식 X",
+      "description": "치이카와 플래그십 스토어 광저우 2호점, 광저우 바이어탄 완샹청점 12/19(토) 그랜드 오픈.\n테마: 사자춤(醒狮) — 캐릭터들이 사자탈을 쓰고 등장.\n주소: 广东省广州市芳村大道中白鹅潭万象城鹅潭坊阅文斋\n교통: 지하철 팡춘(芳村)역 F출구 / 택시는 완샹청 4번 게이트 / 자차는 완샹청 지하주차장\n오픈 기념 굿즈: 미공개\n오픈 전 기간 한정 포토존 이벤트: 12/8~12/17\n최신 정보는 중국 치이카와 공식 계정 확인 — 웨이보: chiikawa吉伊卡哇官方微博 / 샤오홍슈: chiikawa吉伊卡哇",
       "link": "",
       "image": "https://cdn.imagetourls.com/uploads/tyImg/bZFmX13K.png",
       "shopIds": [
@@ -2863,6 +2879,393 @@
       "image": "https://cdn.imagetourls.com/uploads/tyImg/1dWk4CQFN.png",
       "shopIds": [
         "shop_mwepkj2h8axb"
+      ]
+    },
+    {
+      "id": "ev_mxea58yzxku2",
+      "title": "[9090 × 치이카와 2탄] 일본 팝업 1차 추첨 응모",
+      "type": "lottery",
+      "start": "2026-12-08",
+      "end": "2026-12-14",
+      "time": "12/8 13:00 ~ 12/14 13:59",
+      "location": "LINE 사전 신청",
+      "items": [],
+      "description": "9090 × 치이카와 2탄 일본 팝업 입장 1차 추첨 응모.\n응모 기간: 12/8(화) 13:00 ~ 12/14(월) 13:59\n결과 발표: 12/16(수) 13:00 (LINE 메시지, mogily 「申込結果」에서 확인)\n대상 팝업: 도쿄 ZeroBase 시부야 / 오사카 신사이바시 PARCO / 후쿠오카 PARCO / 나고야 PARCO\n· 일본 팝업은 LINE 사전 신청 필수 (1차 추첨 12/8~12/14, 2차 선착순 12/17~)\n· 팝업 한정: 트레이딩 마커 참 900엔, 캔뱃지 400엔 (랜덤 단품, 전 8종)\n· 구매 수량 제한은 온라인과 일본 팝업 동일 조건\n· 시간은 일본·한국 동일",
+      "link": "https://yz-store.com/ko/pages/9090-chiikawa",
+      "image": "https://pbs.twimg.com/media/HY7TvO2aYAAFweF?format=jpg&name=medium",
+      "shopIds": [
+        "shop_mxea58yz4tfc"
+      ]
+    },
+    {
+      "id": "ev_mxea58yzt7i9",
+      "title": "[먼작귀] 2027 미니 달력 판매",
+      "type": "release",
+      "start": "2026-12-08",
+      "end": "",
+      "time": "판매 중",
+      "location": "",
+      "items": [
+        {
+          "name": "2027 미니 달력",
+          "price": "5,000원",
+          "note": "약 65×50×120mm · 탁상형 스프링"
+        }
+      ],
+      "description": "먼작귀 2027 미니 달력 판매 중. 탁상형 스프링 달력, 크기 약 가로 65mm × 깊이 50mm × 높이 120mm. 월마다 캐릭터 일러스트와 메모 칸.\n정가 5,000원.\n※ 판매 시작일 미표기 → 공유일(12/8)로 입력. 판매처는 확인 필요.",
+      "link": "",
+      "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fshop1.phinf.naver.net%2F20261106_122%2F1793938938729MzIB3_JPEG%2F33274210591087138_1346280756.jpg&type=sc960_832",
+      "shopIds": []
+    },
+    {
+      "id": "ev_mxea58yz46w7",
+      "title": "[중국] 치이카와 광저우 바이어탄 완샹청점 오픈 전 포토존 이벤트",
+      "type": "etc",
+      "start": "2026-12-08",
+      "end": "2026-12-17",
+      "time": "10:00~20:00",
+      "location": "광저우 바이어탄 완샹청점 매장 앞 포토존",
+      "items": [
+        {
+          "name": "오픈 기념 테마 스티커 1장",
+          "price": "",
+          "note": "비매품 · 사자탈 캐릭터 8종 + 장식 5종 · 하루 수량 한정"
+        }
+      ],
+      "description": "광저우 바이어탄 완샹청 플래그십 스토어 오픈 전 기간 한정 포토존 이벤트.\n기간: 12/8(화) ~ 12/17(목), 10:00~20:00\n매장 앞 포토존에서 좋아하는 캐릭터를 골라 같이 사진 찍기.\n\n[참여 선물] 테마 스티커 1장 (비매품) — 사자탈 쓴 캐릭터 8종 + 장식 5종이 들어간 오픈 기념 스티커\n받는 방법:\n1) 포토존에서 사진 3장 이상 찍기\n2) #吉伊卡哇广州白鹅潭旗舰店 #chiikawa 해시태그 + 매장 위치 태그해서 샤오홍슈에 업로드\n3) 올린 게시물 화면을 포토존 옆 직원에게 보여주고 받기\n※ 하루 수량 한정, 소진 시 종료\n주소: 广东省广州市芳村大道中白鹅潭万象城鹅潭坊阅文斋\n교통: 지하철 팡춘(芳村)역 F출구 / 택시는 완샹청 4번 게이트 / 자차는 완샹청 지하주차장\n출처: 중국 치이카와 공식 웨이보 (chiikawa吉伊卡哇官方微博)",
+      "link": "",
+      "image": "https://cdn.imagetourls.com/uploads/tyImg/apGnFGsd.png",
+      "shopIds": [
+        "shop_mxcmt9gzr66d"
+      ]
+    },
+    {
+      "id": "ev_mxea58yzn1pw",
+      "title": "[TALKING ODM] 치이카와 커스텀 컬러 하트 키링",
+      "type": "release",
+      "start": "2026-12-09",
+      "end": "",
+      "time": "12:00",
+      "location": "",
+      "items": [
+        {
+          "name": "커스텀 컬러 하트 키링 · 치이카와",
+          "price": "1,980엔",
+          "note": ""
+        },
+        {
+          "name": "커스텀 컬러 하트 키링 · 하치와레",
+          "price": "1,980엔",
+          "note": ""
+        },
+        {
+          "name": "커스텀 컬러 하트 키링 · 우사기",
+          "price": "1,980엔",
+          "note": ""
+        },
+        {
+          "name": "커스텀 컬러 하트 키링 · 모몽가",
+          "price": "1,980엔",
+          "note": ""
+        }
+      ],
+      "description": "아크릴 캐릭터에 하트가 하나 같이 달린 커스텀 키링 (치이카와·하치와레·우사기·모몽가 4종, 각 1,980엔).\n크기: 캐릭터 약 6×6cm, 하트 약 4×3.5cm\n캐릭터 색 9가지: 노멀, 핑크, 오렌지, 옐로, 그린, 초코민트, 블루, 퍼플, 화이트\n하트 색 9가지: 화이트, 핑크, 오렌지, 옐로, 그린, 초코민트, 블루, 퍼플, 그레이\n만드는 순서: 캐릭터·캐릭터 색 선택 → 하트 색 선택 → 하트에 넣을 글자 입력 (글자 수 제한 있음)\n조합: 캐릭터 4 × 색 9 × 하트 9 = 글자 제외 324가지\n※ 완전 수주 생산 — 주문 후 취소 불가, 글자·색 변경 불가. 꾸미기 없이 결제하면 주문 자동 취소되니 미리보기로 꼭 확인.\n발매: 12/9(수) 12:00 (한국 시간 동일)\n출처: 토킹 공식 X @talkingheads_0 (https://x.com/talkingheads_0/status/2130135279067430929)",
+      "link": "https://odm-shop.talking.design/collections/ck-custom-colors-key",
+      "image": "https://cdn.shopify.com/s/files/1/0786/0538/6009/files/261202_odm_ck___lp_01.png?v=1796635128",
+      "shopIds": [
+        "shop_mwvjpfaaltcd"
+      ]
+    },
+    {
+      "id": "ev_mxea58yzjs6r",
+      "title": "[9090 × 치이카와 2탄] 일본 팝업 2차 선착순 신청",
+      "type": "preorder",
+      "start": "2026-12-17",
+      "end": "",
+      "time": "13:00~",
+      "location": "LINE 사전 신청",
+      "items": [],
+      "description": "9090 × 치이카와 2탄 일본 팝업 입장 2차 선착순 신청.\n12/17(목) 13:00~ — 1차에서 전부 낙첨된 경우만, 남는 자리가 있을 때만 열림. 정원이 차면 마감.\n· 일본 팝업은 LINE 사전 신청 필수 (1차 추첨 12/8~12/14, 2차 선착순 12/17~)\n· 팝업 한정: 트레이딩 마커 참 900엔, 캔뱃지 400엔 (랜덤 단품, 전 8종)\n· 구매 수량 제한은 온라인과 일본 팝업 동일 조건\n· 시간은 일본·한국 동일",
+      "link": "https://yz-store.com/ko/pages/9090-chiikawa",
+      "image": "https://pbs.twimg.com/media/HY7TvO2aYAAFweF?format=jpg&name=medium",
+      "shopIds": [
+        "shop_mxea58yz4tfc"
+      ]
+    },
+    {
+      "id": "ev_mxea58yzm9yw",
+      "title": "[9090 × 치이카와 2탄] 온라인 판매·굿즈 수주",
+      "type": "preorder",
+      "start": "2027-01-08",
+      "end": "2027-02-28",
+      "time": "1/8 11:00 판매 시작",
+      "location": "",
+      "items": [
+        {
+          "name": "패턴 집업 후디 (4색)",
+          "price": "11,900엔",
+          "note": ""
+        },
+        {
+          "name": "패턴 쇼츠 (4색)",
+          "price": "7,900엔",
+          "note": ""
+        },
+        {
+          "name": "패턴 롱 팬츠 (4색)",
+          "price": "9,900엔",
+          "note": ""
+        },
+        {
+          "name": "자수 집업 후디 (블랙·스카이·브라운·화이트)",
+          "price": "13,900엔",
+          "note": ""
+        },
+        {
+          "name": "레오파드 후디 (4색)",
+          "price": "12,900엔",
+          "note": ""
+        },
+        {
+          "name": "니트 스웨터 (4종)",
+          "price": "14,900엔",
+          "note": ""
+        },
+        {
+          "name": "레오파드 후드 마스코트 키링 (4종)",
+          "price": "2,900엔",
+          "note": ""
+        },
+        {
+          "name": "의상 마스코트 키링 (4종)",
+          "price": "2,900엔",
+          "note": ""
+        },
+        {
+          "name": "퍼 참 키링",
+          "price": "1,500엔",
+          "note": ""
+        },
+        {
+          "name": "트레이딩 마커 참 (랜덤, 전 8종)",
+          "price": "랜덤 900엔 / 풀셋 7,200엔",
+          "note": "팝업 한정"
+        },
+        {
+          "name": "레오파드 캐릭터 파우치",
+          "price": "5,900엔",
+          "note": ""
+        },
+        {
+          "name": "캐릭터 얼굴 쿠션/파우치",
+          "price": "5,900엔",
+          "note": ""
+        },
+        {
+          "name": "레오파드 슬리퍼",
+          "price": "4,900엔",
+          "note": ""
+        },
+        {
+          "name": "스티커",
+          "price": "900엔",
+          "note": ""
+        },
+        {
+          "name": "소품 세트 (패키지)",
+          "price": "1,500엔",
+          "note": ""
+        },
+        {
+          "name": "텀블러 (4색)",
+          "price": "3,900엔",
+          "note": ""
+        },
+        {
+          "name": "캔뱃지 (랜덤, 전 8종)",
+          "price": "랜덤 400엔 / 풀셋 3,200엔",
+          "note": "팝업 한정"
+        }
+      ],
+      "description": "9090 × 치이카와 2탄 온라인 판매 (YZ STORE, 계정 가입 필요).\n판매 시작: 1/8(금) 11:00\n굿즈 수주 기간: 1/8 ~ 2/28(일) — 아파렐은 재고 소진 시 종료\n발송: 아파렐 1월 하순 / 굿즈 7월 하순\n구매 수량 제한은 온라인과 일본 팝업 동일 조건.\n\n[품목별 가격] 사진 기준 정리 — 상품명은 사진을 보고 붙인 것이라 공식 명칭과 다를 수 있음. 트레이딩 마커 참·캔뱃지는 팝업 한정.",
+      "link": "https://yz-store.com/ko/pages/9090-chiikawa",
+      "image": "https://pbs.twimg.com/media/HY7TvO2aYAAFweF?format=jpg&name=medium",
+      "shopIds": [
+        "shop_mxea58yzwe92"
+      ]
+    },
+    {
+      "id": "ev_mxea58yzjrz2",
+      "title": "[9090 × 치이카와 2탄] 도쿄 팝업 (ZeroBase 시부야)",
+      "type": "popup",
+      "start": "2027-01-08",
+      "end": "2027-01-17",
+      "time": "11:00~21:00",
+      "location": "도쿄 ZeroBase 시부야",
+      "items": [
+        {
+          "name": "트레이딩 마커 참 (랜덤 단품, 전 8종)",
+          "price": "900엔",
+          "note": "팝업 한정"
+        },
+        {
+          "name": "캔뱃지 (랜덤 단품, 전 8종)",
+          "price": "400엔",
+          "note": "팝업 한정"
+        }
+      ],
+      "description": "9090 × 치이카와 2탄 도쿄 팝업.\n기간: 1/8(금) ~ 1/17(일), 11:00~21:00\n· 일본 팝업은 LINE 사전 신청 필수 (1차 추첨 12/8~12/14, 2차 선착순 12/17~)\n· 팝업 한정: 트레이딩 마커 참 900엔, 캔뱃지 400엔 (랜덤 단품, 전 8종)\n· 구매 수량 제한은 온라인과 일본 팝업 동일 조건\n· 시간은 일본·한국 동일",
+      "link": "https://yz-store.com/ko/pages/9090-chiikawa",
+      "image": "https://pbs.twimg.com/media/HY7TvO2aYAAFweF?format=jpg&name=medium",
+      "shopIds": [
+        "shop_mxea58yz4tfc"
+      ]
+    },
+    {
+      "id": "ev_mxea58yz1r27",
+      "title": "[9090 × 치이카와 2탄] 홍콩 팝업",
+      "type": "popup",
+      "start": "2027-01-09",
+      "end": "2027-01-31",
+      "time": "",
+      "location": "홍콩 MOKO 新世紀廣場 1F",
+      "items": [
+        {
+          "name": "OG Logo Tee",
+          "price": "",
+          "note": "해외 팝업 한정"
+        }
+      ],
+      "description": "9090 × 치이카와 2탄 홍콩 팝업.\n기간: 1/9 ~ 1/31\n장소: MOKO 新世紀廣場 1F\n해외 팝업은 각 현지 계정에서 안내 (LINE 신청 대상 아님). 해외 팝업 한정: OG Logo Tee",
+      "link": "https://yz-store.com/ko/pages/9090-chiikawa",
+      "image": "https://pbs.twimg.com/media/HY7TvO2aYAAFweF?format=jpg&name=medium",
+      "shopIds": [
+        "shop_mxea58yz4tfc"
+      ]
+    },
+    {
+      "id": "ev_mxea58yzsky0",
+      "title": "[9090 × 치이카와 2탄] 상하이 팝업",
+      "type": "popup",
+      "start": "2027-01-09",
+      "end": "2027-02-14",
+      "time": "",
+      "location": "상하이 (장소 미공개)",
+      "items": [
+        {
+          "name": "OG Logo Tee",
+          "price": "",
+          "note": "해외 팝업 한정"
+        }
+      ],
+      "description": "9090 × 치이카와 2탄 상하이 팝업.\n기간: 1/9 ~ 2/14, 장소 미공개\n해외 팝업은 각 현지 계정에서 안내 (LINE 신청 대상 아님). 해외 팝업 한정: OG Logo Tee",
+      "link": "https://yz-store.com/ko/pages/9090-chiikawa",
+      "image": "https://pbs.twimg.com/media/HY7TvO2aYAAFweF?format=jpg&name=medium",
+      "shopIds": [
+        "shop_mxea58yz4tfc"
+      ]
+    },
+    {
+      "id": "ev_mxea58z03s5t",
+      "title": "[9090 × 치이카와 2탄] 오사카 팝업 (신사이바시 PARCO)",
+      "type": "popup",
+      "start": "2027-01-22",
+      "end": "2027-01-31",
+      "time": "10:00~20:00",
+      "location": "오사카 신사이바시 PARCO 9F",
+      "items": [
+        {
+          "name": "트레이딩 마커 참 (랜덤 단품, 전 8종)",
+          "price": "900엔",
+          "note": "팝업 한정"
+        },
+        {
+          "name": "캔뱃지 (랜덤 단품, 전 8종)",
+          "price": "400엔",
+          "note": "팝업 한정"
+        }
+      ],
+      "description": "9090 × 치이카와 2탄 오사카 팝업.\n기간: 1/22(금) ~ 1/31(일), 10:00~20:00\n· 일본 팝업은 LINE 사전 신청 필수 (1차 추첨 12/8~12/14, 2차 선착순 12/17~)\n· 팝업 한정: 트레이딩 마커 참 900엔, 캔뱃지 400엔 (랜덤 단품, 전 8종)\n· 구매 수량 제한은 온라인과 일본 팝업 동일 조건\n· 시간은 일본·한국 동일",
+      "link": "https://yz-store.com/ko/pages/9090-chiikawa",
+      "image": "https://pbs.twimg.com/media/HY7TvO2aYAAFweF?format=jpg&name=medium",
+      "shopIds": [
+        "shop_mxea58yz4tfc"
+      ]
+    },
+    {
+      "id": "ev_mxea58z0vflk",
+      "title": "[9090 × 치이카와 2탄] 서울 팝업",
+      "type": "popup",
+      "start": "2027-01-27",
+      "end": "2027-01-31",
+      "time": "",
+      "location": "서울 (장소 미공개)",
+      "items": [
+        {
+          "name": "OG Logo Tee",
+          "price": "",
+          "note": "해외 팝업 한정"
+        }
+      ],
+      "description": "9090 × 치이카와 2탄 서울 팝업.\n기간: 1/27 ~ 1/31, 장소 미공개\n해외 팝업은 각 현지 계정에서 안내 (LINE 신청 대상 아님). 해외 팝업 한정: OG Logo Tee",
+      "link": "https://yz-store.com/ko/pages/9090-chiikawa",
+      "image": "https://pbs.twimg.com/media/HY7TvO2aYAAFweF?format=jpg&name=medium",
+      "shopIds": [
+        "shop_mxea58yz4tfc"
+      ]
+    },
+    {
+      "id": "ev_mxea58z0hwhe",
+      "title": "[9090 × 치이카와 2탄] 후쿠오카 팝업 (후쿠오카 PARCO)",
+      "type": "popup",
+      "start": "2027-02-05",
+      "end": "2027-02-21",
+      "time": "",
+      "location": "후쿠오카 PARCO 2F",
+      "items": [
+        {
+          "name": "트레이딩 마커 참 (랜덤 단품, 전 8종)",
+          "price": "900엔",
+          "note": "팝업 한정"
+        },
+        {
+          "name": "캔뱃지 (랜덤 단품, 전 8종)",
+          "price": "400엔",
+          "note": "팝업 한정"
+        }
+      ],
+      "description": "9090 × 치이카와 2탄 후쿠오카 팝업.\n기간: 2/5(금) ~ 2/21(일)\n※ 기사에는 2/28까지로 나왔으나 LINE 안내(최신 공지) 기준 2/21.\n· 일본 팝업은 LINE 사전 신청 필수 (1차 추첨 12/8~12/14, 2차 선착순 12/17~)\n· 팝업 한정: 트레이딩 마커 참 900엔, 캔뱃지 400엔 (랜덤 단품, 전 8종)\n· 구매 수량 제한은 온라인과 일본 팝업 동일 조건\n· 시간은 일본·한국 동일",
+      "link": "https://yz-store.com/ko/pages/9090-chiikawa",
+      "image": "https://pbs.twimg.com/media/HY7TvO2aYAAFweF?format=jpg&name=medium",
+      "shopIds": [
+        "shop_mxea58yz4tfc"
+      ]
+    },
+    {
+      "id": "ev_mxea58z04h6c",
+      "title": "[9090 × 치이카와 2탄] 나고야 팝업 (나고야 PARCO)",
+      "type": "popup",
+      "start": "2027-02-10",
+      "end": "2027-02-21",
+      "time": "10:00~20:00 (2/17 휴무)",
+      "location": "나고야 PARCO 서관 8F",
+      "items": [
+        {
+          "name": "트레이딩 마커 참 (랜덤 단품, 전 8종)",
+          "price": "900엔",
+          "note": "팝업 한정"
+        },
+        {
+          "name": "캔뱃지 (랜덤 단품, 전 8종)",
+          "price": "400엔",
+          "note": "팝업 한정"
+        }
+      ],
+      "description": "9090 × 치이카와 2탄 나고야 팝업.\n기간: 2/10(수) ~ 2/21(일), 10:00~20:00 (2/17 휴무)\n· 일본 팝업은 LINE 사전 신청 필수 (1차 추첨 12/8~12/14, 2차 선착순 12/17~)\n· 팝업 한정: 트레이딩 마커 참 900엔, 캔뱃지 400엔 (랜덤 단품, 전 8종)\n· 구매 수량 제한은 온라인과 일본 팝업 동일 조건\n· 시간은 일본·한국 동일",
+      "link": "https://yz-store.com/ko/pages/9090-chiikawa",
+      "image": "https://pbs.twimg.com/media/HY7TvO2aYAAFweF?format=jpg&name=medium",
+      "shopIds": [
+        "shop_mxea58yz4tfc"
       ]
     }
   ]
