@@ -1,6 +1,6 @@
 {
   "siteTitle": "굿즈 발매 캘린더",
-  "updatedAt": "2026-12-15T06:58:41.169Z",
+  "updatedAt": "2026-12-15T07:30:05.972Z",
   "shops": [
     {
       "id": "shop_mwepkj2h8axb",
@@ -272,7 +272,7 @@
       "kind": "offline",
       "url": "https://www.chiikawamogumogu.jp/stores/kamakura/",
       "address": "일본 가나가와현 가마쿠라",
-      "note": "한정 굿즈·입점 예약은 공식 사이트·SNS에서 안내 예정"
+      "note": "오픈 특전은 오프라인 전용"
     },
     {
       "id": "shop_mxcmt9gz61s5",
@@ -334,7 +334,7 @@
       "id": "shop_mxcmt9gzyuwc",
       "name": "Talking (온라인스토어)",
       "kind": "online",
-      "url": "https://shop.talkingheads.biz/",
+      "url": "https://shop.talking.design/",
       "address": "",
       "note": ""
     },
@@ -400,7 +400,7 @@
       "kind": "both",
       "url": "https://cha-muuu.com/",
       "address": "",
-      "note": "공식 인스타 @chamuuu_official · 공식몰 12월 중 오픈 예정"
+      "note": "공식 인스타 @chamuuu_official · 판매는 공식몰만"
     },
     {
       "id": "shop_mxiodlrmkv8e",
@@ -409,6 +409,70 @@
       "url": "",
       "address": "중국 상하이",
       "note": "吉伊卡哇面包店 上海旗舰店"
+    },
+    {
+      "id": "shop_mxodszes4g39",
+      "name": "구르망디즈",
+      "kind": "both",
+      "url": "https://www.rakuten.co.jp/gourmandise/",
+      "address": "",
+      "note": "공식몰 예약은 일본 국내 배송만"
+    },
+    {
+      "id": "shop_mxodszes59d6",
+      "name": "애니메이트 온라인",
+      "kind": "online",
+      "url": "",
+      "address": "",
+      "note": "한국에서 바로 접속 불가"
+    },
+    {
+      "id": "shop_mxodszesatlf",
+      "name": "팝콘D스퀘어 성수 모노샵",
+      "kind": "offline",
+      "url": "https://www.instagram.com/popcond_seongsu/",
+      "address": "서울 성동구 연무장길 37-29 3F",
+      "note": "인스타 @popcond_seongsu · 요일별 판매 상품 다름"
+    },
+    {
+      "id": "shop_mxodszes586b",
+      "name": "세븐일레븐 (일본)",
+      "kind": "offline",
+      "url": "https://www.sej.co.jp/cmp/ck2612/",
+      "address": "일본 전국 세븐일레븐",
+      "note": "세븐넷 쇼핑(온라인) 굿즈 판매도 있음"
+    },
+    {
+      "id": "shop_mxodszeswbjn",
+      "name": "대만 세븐일레븐",
+      "kind": "offline",
+      "url": "https://www.7-11.com.tw/",
+      "address": "대만 전역",
+      "note": "예약은 계산대에서 전단 바코드 제시"
+    },
+    {
+      "id": "shop_mxodszesp8hy",
+      "name": "대만 패밀리마트",
+      "kind": "offline",
+      "url": "",
+      "address": "대만 전역",
+      "note": ""
+    },
+    {
+      "id": "shop_mxodszesk8re",
+      "name": "세가 프라이즈",
+      "kind": "offline",
+      "url": "https://segaplaza.jp/",
+      "address": "일본 게임센터",
+      "note": "크레인 게임 경품"
+    },
+    {
+      "id": "shop_mxodszes0e5i",
+      "name": "CHIIKAWA SHOP in TAIPEI",
+      "kind": "offline",
+      "url": "https://chiikawa-info.jp/ck_w/taipei/index.html",
+      "address": "대만 타이베이",
+      "note": ""
     }
   ],
   "events": [
@@ -1763,12 +1827,57 @@
       "location": "일본 전국 세븐일레븐 · 이토요카도 점포",
       "items": [
         {
-          "name": "애니마이쿠지 치이카와",
-          "price": "1회 950.40엔",
-          "note": "부가세 포함"
+          "name": "1회",
+          "price": "950.40엔",
+          "note": "부가세 포함 · 꽝 없음"
+        },
+        {
+          "name": "① 고타츠에 들어간 친구들 디오라마 피규어",
+          "price": "",
+          "note": ""
+        },
+        {
+          "name": "② 코끼리 코에서 김 나오는 휴대용 가습기",
+          "price": "",
+          "note": ""
+        },
+        {
+          "name": "③~⑤ 방석에 앉아 귤 먹는 누이 3종",
+          "price": "",
+          "note": ""
+        },
+        {
+          "name": "⑥~⑬ '곶감이 되어 버렸다…!?' 마스코트 8종 (서로 이어서 놀 수 있음)",
+          "price": "",
+          "note": ""
+        },
+        {
+          "name": "⑭~⑮ 블랭킷 2종 (메인 그림 / 레트로 패턴)",
+          "price": "",
+          "note": ""
+        },
+        {
+          "name": "⑯~㉓ 자수 들어간 퀼팅 파우치 8종",
+          "price": "",
+          "note": ""
+        },
+        {
+          "name": "㉔~㉗ 레트로 캐니스터(보관 용기) 4종",
+          "price": "",
+          "note": ""
+        },
+        {
+          "name": "라스트상: 꼬리가 흔들흔들 움직이는 시계",
+          "price": "",
+          "note": "점포에서 마지막 한 장 뽑는 사람"
+        },
+        {
+          "name": "애니마이 찬스상: 누이 3종 세트",
+          "price": "",
+          "note": "100명 추첨 · 응모 2027/1/11까지"
         }
       ],
-      "description": "애니마이쿠지 치이카와 12월 경품. 2026년 12월 12일(토)부터 발매 예정.\n메이커 희망 소매가격: 1회 950.40엔 (부가세 포함)\n취급점: 전국 세븐일레븐, 이토요카도 점포\n※ 상품이 없어지는 대로 종료. 점포에 따라 취급 중지·발매 시기 상이, 일부 점포는 취급 없음.",
+      "description": "애니마이쿠지 치이카와 12/12(토)부터 세븐일레븐·이토요카도에서 발매. 1회 950.40엔(세금 포함), 꽝 없는 쿠지.\n쿠지 종이에 적힌 캠페인 번호로 응모하면 추첨으로 100명에게 누이 3종 세트를 주는 애니마이 찬스상 (응모 2027/1/11까지).\n※ 상품이 없어지는 대로 종료. 점포에 따라 취급 중지·발매 시기 상이, 일부 점포는 취급 없음.\n출처: 애니마이 공식 X https://x.com/anymyplay/status/2131313055124631559",
       "link": "https://anymy.jp/kuji/projects/31",
       "image": "https://s3.ap-northeast-1.amazonaws.com/img.fancommerce.jp/prod-anymy_/62db7999-1fbf-4af4-86d8-c6e1f3954e29_4568fcbb-979f-4729-9ee4-1ae79454e604.jpg",
       "shopIds": [
@@ -2646,12 +2755,12 @@
         {
           "name": "마스코트 세트 (복의 신 쿠리만주·오카메)",
           "price": "3,080엔",
-          "note": ""
+          "note": "일반 배송 / 예약 판매(수량 한정) 동시 판매"
         },
         {
           "name": "상냥해진 우사기와 부적 세트",
           "price": "2,750엔",
-          "note": ""
+          "note": "일반 배송 / 예약 판매(수량 한정) 동시 판매"
         },
         {
           "name": "러버 스트랩 키홀더 (치이카와 / 하치와레 / 우사기 / 모몽가 / 쿠리만주 / 라코 / 시사 / 후루혼야)",
@@ -2669,7 +2778,7 @@
           "note": "12/18 선행 예약 · 12/25 발매"
         }
       ],
-      "description": "일본 치이카와마켓 12/18(금) 11시 신상 판매.\n복 & 저주 같은 마스코트 등장, 「치이프라」 치이카와와 / 하치와레와 자전거 사전 예약 판매도 시작 (12/25 발매).\n· 가격은 모두 세금 포함\n※ 상품명은 일본어 원제를 한국어로 옮긴 것\n출처: 치이카와마켓 공식 X",
+      "description": "일본 치이카와마켓 12/18(금) 11시 신상 판매.\n복 & 저주 같은 마스코트 등장, 「치이프라」 치이카와와 / 하치와레와 자전거 사전 예약 판매도 시작 (12/25 발매).\n\n[주의 사항] 쿠리만주(복의 신)·천사 우사기 신상품은 두 가지 방식을 동시 판매\n① 일반 배송: 평소와 같이 발송\n② 예약 판매(수량 한정): 「4월 하순」 이후 입고되는 대로 순차 발송 (주문 제작 상품 아님, 다른 상품과 함께 구매 가능)\n→ 상품 목록 페이지에서 확인\n· 가격은 모두 세금 포함\n※ 상품명은 일본어 원제를 한국어로 옮긴 것\n출처: 치이카와마켓 공식 X (https://x.com/chiikawa_market/status/2132438626592252234)",
       "link": "https://chiikawamarket.jp/",
       "image": "https://chiikawamarket.jp/cdn/shop/files/20261218___banner.png?v=1796360607&width=672",
       "shopIds": [
@@ -2795,8 +2904,174 @@
       "end": "",
       "time": "",
       "location": "일본 가나가와현 가마쿠라",
-      "items": [],
-      "description": "「치이카와 모구모구 본포 가마쿠라점」 2026년 12월 21일(월) 신규 오픈.\n한정 굿즈와 입점 예약 등에 관한 정보는 공식 사이트와 공식 SNS에서 안내 예정.\n공식 사이트: chiikawamogumogu.jp\n출처: 치이카와 모구모구 본포 공식 X",
+      "items": [
+        {
+          "name": "[가마쿠라점 한정] 대불 같은 누이구루미 (치이카와 / 하치와레 / 우사기 / 쿠리만주)",
+          "price": "각 2,640엔",
+          "note": ""
+        },
+        {
+          "name": "[가마쿠라점 한정] 수국 아프로 마스코트 (치이카와 / 하치와레 / 우사기)",
+          "price": "각 2,420엔",
+          "note": ""
+        },
+        {
+          "name": "[가마쿠라점 한정] 트레이딩 비둘기와 모두의 기념품 키홀더 (전 8종)",
+          "price": "단품 660엔 / BOX 5,280엔",
+          "note": ""
+        },
+        {
+          "name": "[가마쿠라점 한정] 트레이딩 수국 아크릴 스탠드 (전 8종)",
+          "price": "단품 605엔 / BOX 4,840엔",
+          "note": ""
+        },
+        {
+          "name": "[가마쿠라점 한정] 트레이딩 가마쿠라 홀로그램 캔뱃지 (전 8종)",
+          "price": "단품 385엔 / BOX 3,080엔",
+          "note": ""
+        },
+        {
+          "name": "[가마쿠라점 한정] 포켓터블 에코백 (수국 / 가마쿠라)",
+          "price": "각 1,650엔",
+          "note": ""
+        },
+        {
+          "name": "[가마쿠라점 한정] 런치 사이즈 토트백 (대불)",
+          "price": "2,640엔",
+          "note": ""
+        },
+        {
+          "name": "[가마쿠라점 한정] 미니 킨차쿠 2개 세트 (수국)",
+          "price": "1,320엔",
+          "note": ""
+        },
+        {
+          "name": "[가마쿠라점 한정] 적당한 사이즈의 킨차쿠 (가마쿠라)",
+          "price": "1,320엔",
+          "note": ""
+        },
+        {
+          "name": "[가마쿠라점 한정] 대불 거즈 핸드타월 (치이카와 / 하치와레 / 우사기)",
+          "price": "각 825엔",
+          "note": ""
+        },
+        {
+          "name": "[가마쿠라점 한정] 3연 아크릴 참 (수국 / 대불)",
+          "price": "각 1,320엔",
+          "note": ""
+        },
+        {
+          "name": "[가마쿠라점 한정] 대불 방울 달린 키홀더 (치이카와 / 하치와레 / 우사기)",
+          "price": "각 990엔",
+          "note": ""
+        },
+        {
+          "name": "[가마쿠라점 한정] 기념품 볼록 마그넷 (대불)",
+          "price": "990엔",
+          "note": ""
+        },
+        {
+          "name": "[가마쿠라점 한정] 큰 캔뱃지 (수국 / 대불)",
+          "price": "각 440엔",
+          "note": ""
+        },
+        {
+          "name": "[가마쿠라점 한정] 클리어파일 (가마쿠라 / 대불)",
+          "price": "각 385엔",
+          "note": ""
+        },
+        {
+          "name": "[가마쿠라점 한정] 클리어 마스킹테이프 (수국 / 대불)",
+          "price": "각 880엔",
+          "note": ""
+        },
+        {
+          "name": "[가마쿠라점 한정] 플레이크 씰 (수국과 모두 / 비둘기와 모두)",
+          "price": "각 660엔",
+          "note": ""
+        },
+        {
+          "name": "파타파타 메모 (가마쿠라)",
+          "price": "770엔",
+          "note": ""
+        },
+        {
+          "name": "가마쿠라 스마트폰 사이즈 스티커 (치이카와 / 하치와레 / 우사기 / 모몽가 / 쿠리만주 / 시사 / 라코 / 후루혼야)",
+          "price": "각 330엔",
+          "note": ""
+        },
+        {
+          "name": "가마쿠라 티셔츠 대불 치이카와들 (블랙, M / L / XL)",
+          "price": "각 3,850엔",
+          "note": ""
+        },
+        {
+          "name": "가마쿠라 티셔츠 고롱 (화이트, M / L / XL)",
+          "price": "각 3,850엔",
+          "note": ""
+        },
+        {
+          "name": "가마쿠라 집업 파카 고롱 (애쉬, M / L / XL)",
+          "price": "각 7,150엔",
+          "note": ""
+        },
+        {
+          "name": "가마쿠라 킨차쿠 숄더 포셰트 대불 치이카와들 (블랙)",
+          "price": "",
+          "note": ""
+        },
+        {
+          "name": "가마쿠라 토트백 가마쿠라 맵 (옐로)",
+          "price": "3,300엔",
+          "note": ""
+        },
+        {
+          "name": "[가마쿠라점 한정] 머그컵 대불 모두",
+          "price": "1,540엔",
+          "note": ""
+        },
+        {
+          "name": "[가마쿠라점 한정] 콩접시 대불 모두",
+          "price": "990엔",
+          "note": ""
+        },
+        {
+          "name": "[가마쿠라점 한정] 노렌 (가로로 긴) 쇼난 비치 모두",
+          "price": "3,850엔",
+          "note": ""
+        },
+        {
+          "name": "[가마쿠라점 한정] 노렌 대불 모두",
+          "price": "1,980엔",
+          "note": ""
+        },
+        {
+          "name": "[가마쿠라점 한정] 미니 캔버스 마그넷 (쇼난 비치 모두 / 대불 모두)",
+          "price": "각 990엔",
+          "note": ""
+        },
+        {
+          "name": "[가마쿠라점 한정] 내열유리 머그컵 (대불 모두 / 쇼난 비치 모두)",
+          "price": "각 2,090엔",
+          "note": ""
+        },
+        {
+          "name": "[가마쿠라점 한정] 미니 프레임 마그넷 (대불 모두 / 쇼난 비치 모두)",
+          "price": "각 495엔",
+          "note": ""
+        },
+        {
+          "name": "[오타루점 한정 표기] 노렌 레트로",
+          "price": "1,980엔",
+          "note": ""
+        },
+        {
+          "name": "[오타루점 한정 표기] 테누구이 소",
+          "price": "1,430엔",
+          "note": ""
+        }
+      ],
+      "description": "「치이카와 모구모구 본포 가마쿠라점」 2026년 12월 21일(월) 신규 오픈. 가마쿠라점 한정 굿즈(대불·수국·쇼난 비치 테마) 다수 판매.\n· 가격은 모두 세금 포함\n· 킨차쿠 숄더 포셰트는 캡처에서 가격 확인 불가\n· 리스트에 '오타루점 한정' 표기 상품 2개(노렌 레트로, 테누구이 소)도 함께 실려 있었음\n\n[오픈 기념 특전] (12/21부터, 오프라인 전용 · 온라인 제외)\n· 3,000엔(세금 포함) 이상 구매: 아크릴 카드\n· 8,000엔(세금 포함) 이상 구매: 텐트 원단 발수 사코슈\n\n입점 예약 등 자세한 내용은 공식 홈페이지(chiikawamogumogu.jp)와 공식 SNS 확인.\n출처: 치이카와 모구모구 본포 공식 X @chiikawamgmg",
       "link": "https://www.chiikawamogumogu.jp/stores/kamakura/",
       "image": "https://www.chiikawamogumogu.jp/prod/wp-content/uploads/2026/11/kamakura-hero-logo-character.png",
       "shopIds": [
@@ -3839,25 +4114,25 @@
         {
           "name": "입체 누이 키홀더 · 치이카와 / 하치와레 / 우사기",
           "price": "",
-          "note": "트위드 소재 · 참 베이스"
+          "note": "트위드 소재 · 전시만"
         },
         {
-          "name": "트래블백 파츠 (트렁크·보스턴백 미니 파츠, 전 14종)",
+          "name": "트래블백 파츠 (전 14종)",
           "price": "",
-          "note": "PU·트위드 · 크리스털 글자 파츠로 이니셜 참"
+          "note": "전시만"
         },
         {
           "name": "이니셜 펄 커스텀 참",
           "price": "",
-          "note": "진주 손잡이 + 리본"
+          "note": "전시만"
         },
         {
           "name": "체인 달린 미니백 파우치",
           "price": "",
-          "note": "트위드·퀼팅·데님·크리스털·진주 등"
+          "note": "전시만"
         }
       ],
-      "description": "캐릭터를 골라 파츠와 이니셜을 붙여 나만의 가방 참을 만드는 브랜드 Cha-muuu(차무) 첫 팝업.\n캐릭터: 치이카와 계열(치이카와·하치와레·우사기, 트위드 소재) / 디즈니 계열(미키·미니·푸, 합성가죽)\n가격대: 500엔~7,000엔(세금 포함), 상품별 가격 미공개\n\n[팝업]\n기간: 12/18(금) ~ 12/27(일) 10일간\n장소: ZeroBase 오모테산도 (오모테산도역 도보 1분)\n영업: 평일 11:00~19:00, 주말 11:00~20:00 (마지막 날만 19:00 종료)\n입장: 자유·무료 예정 (혼잡 시 입장 방법 변경 가능)\n1층 상품 전시 / 2층 포토스팟 + 파츠 끼워 보기 체험 공간. 팝업 현장 구매 가능 여부는 미공개.\n\n공식몰은 12월 중 오픈 예정 (현재 점검 중), 해외 배송 정보 없음.\n공식 인스타: https://www.instagram.com/chamuuu_official/\n공식몰: https://cha-muuu.com/\n출처: 주식회사 판파레워크 보도자료 (PR TIMES) https://prtimes.jp/main/html/rd/p/000000001.000193449.html",
+      "description": "Cha-muuu(차무) 첫 팝업. ※ 팝업은 구경(전시·체험)만 가능하고 상품 판매는 없음 — 구매는 12/18부터 공식몰에서.\n기간: 12/18(금) ~ 12/27(일) 10일간\n장소: ZeroBase 오모테산도 (오모테산도역 도보 1분)\n영업: 평일 11:00~19:00, 주말 11:00~20:00 (마지막 날만 19:00 종료)\n입장: 자유·무료 예정 (혼잡 시 입장 방법 변경 가능)\n1층 상품 전시 / 2층 포토스팟 + 파츠 끼워 보기 체험 공간.\n공식 인스타: https://www.instagram.com/chamuuu_official/\n공식몰: https://cha-muuu.com/\n출처: 주식회사 판파레워크 보도자료 (PR TIMES) https://prtimes.jp/main/html/rd/p/000000001.000193449.html",
       "link": "https://prtimes.jp/main/html/rd/p/000000001.000193449.html",
       "image": "https://prcdn.freetls.fastly.net/release_image/193449/1/193449-1-fd990f4e9d9f094d1645b5eec13eb28a-2050x934.png?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff",
       "shopIds": [
@@ -3976,6 +4251,825 @@
       "image": "https://www.everland.com/contents/ia/contents/banner/3d26b2ae856b4525adc6ff9eb038cc21.jpg",
       "shopIds": [
         "shop_mwvjpfaas2ev"
+      ]
+    },
+    {
+      "id": "ev_mxodszes455h",
+      "title": "[세븐일레븐 × 치이카와] 겨울 콜라보 메뉴·굿즈",
+      "type": "release",
+      "start": "2026-11-30",
+      "end": "",
+      "time": "상품별 순차 발매",
+      "location": "일본 세븐일레븐 점포",
+      "items": [
+        {
+          "name": "별 세 개 오므라이스",
+          "price": "498엔",
+          "note": "12/1~"
+        },
+        {
+          "name": "풀뽑기 검정 합격 축하해! 배덕 라멘",
+          "price": "460엔",
+          "note": "12/2~"
+        },
+        {
+          "name": "극복했다! 브로콜리 숲 샐러드",
+          "price": "298엔",
+          "note": "12/1~"
+        },
+        {
+          "name": "버섯 크림 수프",
+          "price": "358엔",
+          "note": "12/1~"
+        },
+        {
+          "name": "잡혀버렸다! 하치와레 토르티야 말이",
+          "price": "298엔",
+          "note": "11/30~ · 오키나와 제외"
+        },
+        {
+          "name": "모몽가가 감싸인 오믈렛",
+          "price": "280엔",
+          "note": "12/1~ · 꿀 포함, 1살 미만 섭취 금지"
+        },
+        {
+          "name": "악몽의 빙글빙글 스무디 베리믹스 (세븐카페)",
+          "price": "389엔",
+          "note": "12/1~"
+        },
+        {
+          "name": "치이카와 깨앙금만 (중화만)",
+          "price": "149엔",
+          "note": "12/3~ · 긴키 제외"
+        },
+        {
+          "name": "치이카와 팥앙금만 (중화만)",
+          "price": "130엔",
+          "note": "12/3~ · 긴키만"
+        },
+        {
+          "name": "하치와레 치즈카레만",
+          "price": "167엔",
+          "note": "12/3~"
+        },
+        {
+          "name": "우사기 피자만",
+          "price": "158엔",
+          "note": "12/3~"
+        },
+        {
+          "name": "핫 카페라테 R / L (치이카와 디자인 컵 2종)",
+          "price": "204엔 / 260엔",
+          "note": "12/4~"
+        },
+        {
+          "name": "과자: 부타멘 굵은면 스낵 돈코츠 맛",
+          "price": "198엔",
+          "note": "12/2~"
+        },
+        {
+          "name": "과자: 컷 욧짱",
+          "price": "120엔",
+          "note": "12/2~"
+        },
+        {
+          "name": "과자: 럭키 마요 오카키 매운 카레 맛",
+          "price": "178엔",
+          "note": "12/2~"
+        },
+        {
+          "name": "스테인리스 텀블러 카페컵 ver. / 파스텔톤 ver. (550ml)",
+          "price": "2,200엔",
+          "note": "12/3~"
+        },
+        {
+          "name": "중화만 봉투 모양 파우치 (카라비너 포함)",
+          "price": "1,500엔",
+          "note": "12/3~"
+        },
+        {
+          "name": "카페컵 모양 파우치 (스트랩 포함)",
+          "price": "2,400엔",
+          "note": "12/18~"
+        },
+        {
+          "name": "중화만 모양 수납 케이스 달린 에코백",
+          "price": "1,400엔",
+          "note": "12/18~"
+        }
+      ],
+      "description": "세븐일레븐 × 치이카와 '겨울도 치이카와와 두근두근하자!' 콜라보. 11/30부터 상품별 순차 발매.\n· 중화만은 밑에 깔린 종이가 오리지널 디자인 — 가운데 선 위에 캐릭터가 있는 것이 레어 디자인\n· 12/3부터 튀김·프랑크·중화만 등 계산대 옆 상품 포장지가 치이카와 그림 (전 7종, 비매품, 수량 한정)\n\n[세븐넷 쇼핑] 굿즈 1인 1개씩 판매\n· 1탄 12/3 14:00: 텀블러 2종, 중화만 봉투 파우치\n· 2탄 12/18(금) 14:00: 카페컵 파우치, 에코백\n· 점포 신청 뚜껑 달린 머그컵 3종(치이카와·하치와레·우사기, 각 3,300엔, 종류별 5,000개)은 신청 종료\n※ 가격은 따로 적지 않은 것은 세금 별도 (음식 8%, 굿즈 10% 추가)\n※ 점포마다 안 파는 상품이 있고 발매일이 조금씩 다를 수 있음",
+      "link": "https://www.sej.co.jp/cmp/ck2612/collabo/",
+      "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMjRfMjQx%2FMDAxNzk1NDk4ODIyNDQz.zqRUapk6f82WM_P9Q_3801GxkgLRb6Z3xMFSgqYpGKEg.Gz52NOyUTMRlNdyPM8AqKeUonmWfi8F9Hp371_3TGj8g.JPEG%2F900_1795498821280.jpg&type=a340",
+      "shopIds": [
+        "shop_mxodszes586b"
+      ]
+    },
+    {
+      "id": "ev_mxodszes25p2",
+      "title": "[파레드 프라이즈] 치이카와 비즈 라이트 ①",
+      "type": "release",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "time": "12월 프라이즈",
+      "location": "일본 게임센터 (프라이즈)",
+      "items": [
+        {
+          "name": "비즈 라이트 ① (하치와레 / 치이카와)",
+          "price": "",
+          "note": "오돌토돌한 비즈 재질 무드등 · 존재감 넘치는 사이즈"
+        }
+      ],
+      "description": "파레드 프라이즈 12월 새 정보 — 치이카와 비즈 라이트 ①. 오돌토돌한 비즈 재질의 무드등으로, 사진에는 하치와레·치이카와. \"존재감 넘치는 사이즈\".\n크레인게임 등 프라이즈 경품 (판매 상품 아님). 세부 사항은 추후 공지 (정확한 날짜 미정 → 12월 전체로 입력).\n출처: 파레드 프라이즈 공식 계정 (12/10 게시)",
+      "link": "https://www.parade-inc.net/",
+      "image": "https://postfiles.pstatic.net/MjAyNjEyMTRfMjYy/MDAxNzk3MjU3MDY2MzIz.jL1E_6uh7eNe-aEtf3Z7ADzznEpV6xtz4Pbe9lvqDakg.2LdHqxqNjEYgimd8VBB_EvBBmJ-nPjQwvTwURETzZQsg.JPEG/1000064229.jpg?type=w966",
+      "shopIds": [
+        "shop_mxcmt9gz0f6i"
+      ]
+    },
+    {
+      "id": "ev_mxodszesgg6w",
+      "title": "[파레드 프라이즈] 치이카와 얼굴 BIG 실리콘 파우치",
+      "type": "release",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "time": "12월 프라이즈",
+      "location": "일본 게임센터 (프라이즈)",
+      "items": [
+        {
+          "name": "얼굴 BIG 실리콘 파우치",
+          "price": "",
+          "note": "러버 태그 달림 · 프라이즈 경품"
+        }
+      ],
+      "description": "파레드 프라이즈 12월 경품 신정보. 호평받았던 미니 사이즈 실리콘 파우치가 러버 태그 달린 큰 사이즈로 등장.\n크레인게임 등 프라이즈 경품 (판매 상품 아님). 세부 사항은 추후 안내 (정확한 날짜 미정 → 12월 전체로 입력).\n출처: 파레드 프라이즈 공식 X",
+      "link": "",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwC4rQbcbBuM48Yog1d9g8ljBYQ_1h27U21u9yn7Rjgg&s",
+      "shopIds": [
+        "shop_mxcmt9gz0f6i"
+      ]
+    },
+    {
+      "id": "ev_mxodszetvhfv",
+      "title": "[세븐일레븐 × 치이카와] 덤(오마케) 캠페인",
+      "type": "etc",
+      "start": "2026-12-03",
+      "end": "2026-12-23",
+      "time": "캠페인별 시작 10:00",
+      "location": "일본 세븐일레븐 점포",
+      "items": [
+        {
+          "name": "샤카푸니 참 (초콜릿 과자 2개 구매)",
+          "price": "",
+          "note": "12/3~12/16 · 점포당 24개(종류별 4개)"
+        },
+        {
+          "name": "A5 노트 (영양 드링크·파우치 젤리 3개 구매)",
+          "price": "",
+          "note": "12/5~12/18 · 점포당 30권(종류별 5권)"
+        },
+        {
+          "name": "참 약 5.5cm (음료 2병 구매)",
+          "price": "",
+          "note": "12/8~12/21 · 점포당 48개(종류별 8개)"
+        },
+        {
+          "name": "A4 클리어파일 (아이스 2개 구매)",
+          "price": "",
+          "note": "12/10~12/23 · 점포당 24장(종류별 4장)"
+        }
+      ],
+      "description": "대상 상품을 한 번에 사면 그 자리에서 주는 덤. 6종(치이카와·하치와레·우사기·쿠리만주·모몽가·시사), 점포마다 선착순.\n· 초콜릿: 롯데 가나·아몬드 초콜릿·크런키, 메이지 키노코노야마·타케노코노사토, 모리나가 초코볼 등\n· 드링크·젤리: 초콜라BB, C1000, 곤약젤리, 큐피코와, 치오비타, in젤리 등\n· 음료: 포카리스웨트 900ml, 이온워터 900ml, 군군구르트, 공차 2종\n· 아이스: 피노, 파름 초콜릿, 자이언트콘, 블랙썬더 아이스, 슈퍼컵 초바닐라 (서로 섞어서 사도 됨)\n※ 다 떨어지면 기간 안이어도 종료",
+      "link": "https://www.sej.co.jp/cmp/ck2612/",
+      "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMjRfMjQx%2FMDAxNzk1NDk4ODIyNDQz.zqRUapk6f82WM_P9Q_3801GxkgLRb6Z3xMFSgqYpGKEg.Gz52NOyUTMRlNdyPM8AqKeUonmWfi8F9Hp371_3TGj8g.JPEG%2F900_1795498821280.jpg&type=a340",
+      "shopIds": [
+        "shop_mxodszes586b"
+      ]
+    },
+    {
+      "id": "ev_mxodszetws2e",
+      "title": "[세븐일레븐 × 치이카와] LINE 응모 경품 캠페인 (시리얼)",
+      "type": "lottery",
+      "start": "2026-12-03",
+      "end": "2026-12-27",
+      "time": "대상 구매 12/3~12/18 · 응모 마감 12/27 23:59",
+      "location": "LINE 응모",
+      "items": [
+        {
+          "name": "모몽가가 감싸인 블랭킷 & 쿠션 (5시리얼)",
+          "price": "",
+          "note": "300명"
+        },
+        {
+          "name": "목욕 타월 & 페이스 타월 세트 (3시리얼)",
+          "price": "",
+          "note": "100명"
+        },
+        {
+          "name": "세븐일레븐 전용 QUO카드Pay 1,000엔 (1시리얼)",
+          "price": "",
+          "note": "1,000명"
+        },
+        {
+          "name": "디지털 포토프레임 (1시리얼 응모 시 100%)",
+          "price": "",
+          "note": "5종 중 선택 · 12/31까지 사용"
+        }
+      ],
+      "description": "12/3~12/18에 대상 상품을 사면 세금 포함 100엔마다 영수증에 시리얼 1개. 결제 전 세븐일레븐 앱 회원 코드를 보여주면 앱으로 같은 개수를 한 번 더 줘서 2배.\n대상: 콜라보 메뉴 6종, 스무디, 중화만, 핫 카페라테 R·L + 일반 핫 카페라테 R·L, 일반 중화만 4종(깨앙금·팥앙금·피자만·특제 피자만)\n대상 아님: 케이크, 치킨 배럴, 과자, 쿠지, 굿즈, 에호마키\n응모하면 바로 결과 확인. 응모 마감 12/27 23:59.\n※ 경품 발송은 일본 국내만 (디지털 포토프레임은 한국에서도 사용 가능)",
+      "link": "https://www.sej.co.jp/cmp/ck2612/receipt/",
+      "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMjRfMjQx%2FMDAxNzk1NDk4ODIyNDQz.zqRUapk6f82WM_P9Q_3801GxkgLRb6Z3xMFSgqYpGKEg.Gz52NOyUTMRlNdyPM8AqKeUonmWfi8F9Hp371_3TGj8g.JPEG%2F900_1795498821280.jpg&type=a340",
+      "shopIds": [
+        "shop_mxodszes586b"
+      ]
+    },
+    {
+      "id": "ev_mxodszetuim0",
+      "title": "[엔스카이] 치이카와 mitamemo 컵 코스터 (전 8종)",
+      "type": "release",
+      "start": "2026-12-11",
+      "end": "2026-12-20",
+      "time": "12월 중순 순차 발매",
+      "location": "치이카와랜드, 치이카와마켓, 일본 전국 잡화점 등",
+      "items": [
+        {
+          "name": "mitamemo 컵 코스터 (전 8종, 랜덤)",
+          "price": "1개 550엔 / 1BOX(8개) 4,400엔",
+          "note": "약 가로 9cm × 세로 10cm"
+        }
+      ],
+      "description": "엔스카이 치이카와 mitamemo 컵 코스터, 전 8종 랜덤(블라인드 패키지).\n종류: 1 미소라멘 / 2 郎(라멘집) / 3 巨 우동 / 4 巨 모던야키 / 5 딸기 푸딩 / 6 초코 푸딩 / 7 오시루코(단팥죽) / 8 도넛 (8번 도넛만 클리어 소재)\n뒷면에도 그림이 따로 들어가 있음 (예: 딸기 푸딩 뒷면엔 \"초코 푸딩 발매 중!\").\n가격: 1개 550엔, 1BOX(8개) 4,400엔 (세금 포함) / 크기 약 9×10cm\n판매: 치이카와랜드, 치이카와마켓, 전국 잡화점 등에서 12월 중순부터 순차 발매 예정 (정확한 날짜 미정 → 12/11~12/20로 입력).\n출처: 엔스카이 잡화 공식 X @ensky_ZAKKA",
+      "link": "https://x.com/ensky_ZAKKA/status/2131282843020222816",
+      "image": "",
+      "shopIds": [
+        "shop_mwvjpfaaynej"
+      ]
+    },
+    {
+      "id": "ev_mxodszetun5v",
+      "title": "[팝콘D스퀘어 성수] 치이카와 신상 굿즈 입고 (모노샵)",
+      "type": "restock",
+      "start": "2026-12-11",
+      "end": "",
+      "time": "요일별 판매 상품 다름",
+      "location": "서울 성동구 연무장길 37-29 팝콘D스퀘어 성수 3F 모노샵(MONO shop)",
+      "items": [
+        {
+          "name": "[월·수·금·일] 인어섬 비밀 멀티 타월",
+          "price": "",
+          "note": "품목별 1인 2개"
+        },
+        {
+          "name": "[월·수·금·일] PUKU CHURU 스티커",
+          "price": "",
+          "note": "품목별 1인 2개"
+        },
+        {
+          "name": "[월·수·금·일] 폭신 쿠션 마스코트",
+          "price": "",
+          "note": "품목별 1인 2개"
+        },
+        {
+          "name": "[화·목·토] 흔들흔들 헤드 피규어 ①",
+          "price": "",
+          "note": "품목별 1인 2개"
+        },
+        {
+          "name": "[화·목·토] 흔들흔들 헤드 피규어 ②",
+          "price": "",
+          "note": "품목별 1인 2개"
+        },
+        {
+          "name": "[화·목·토] 미니 컬렉트북 키홀더",
+          "price": "",
+          "note": "품목별 1인 2개"
+        },
+        {
+          "name": "[화·목·토] 인어섬 데스크탑 피규어",
+          "price": "",
+          "note": "품목별 1인 2개"
+        }
+      ],
+      "description": "대원미디어 공지 — 팝콘D스퀘어 성수 3층 모노샵(MONO shop)에 치이카와 신상 굿즈 입고.\n요일별로 판매 상품이 다르니 방문 전 판매 일정 확인.\n· 월·수·금·일: 인어섬 비밀 멀티 타월, PUKU CHURU 스티커, 폭신 쿠션 마스코트\n· 화·목·토: 흔들흔들 헤드 피규어 ①②, 미니 컬렉트북 키홀더, 인어섬 데스크탑 피규어\n\n[구매 안내]\n· 일일 한정 수량, 재고 소진 시 조기 판매 종료\n· 품목별 1인 2개까지\n주소: 서울 성동구 연무장길 37-29 팝콘D스퀘어 성수 3F\n출처: 대원미디어 공식 X @daewonmedia_tv / 매장 인스타 @popcond_seongsu",
+      "link": "https://www.instagram.com/popcond_seongsu/",
+      "image": "",
+      "shopIds": [
+        "shop_mxodszesatlf"
+      ]
+    },
+    {
+      "id": "ev_mxodszetuoiu",
+      "title": "[대만 세븐일레븐] 치이카와 바퀴 달린 여행가방 예약",
+      "type": "preorder",
+      "start": "2026-12-16",
+      "end": "2027-01-13",
+      "time": "12/16 11:00 ~ 1/13 23:59 (대만 시간)",
+      "location": "대만 세븐일레븐 매장 (예약한 매장에서 수령)",
+      "items": [
+        {
+          "name": "바퀴 달린 여행가방 · 치이카와 (베이지)",
+          "price": "NT$980",
+          "note": "약 35×54×22cm"
+        },
+        {
+          "name": "바퀴 달린 여행가방 · 하치와레 (검정)",
+          "price": "NT$980",
+          "note": "약 35×54×22cm"
+        },
+        {
+          "name": "바퀴 달린 여행가방 · 우사기 (남색)",
+          "price": "NT$980",
+          "note": "약 35×54×22cm"
+        }
+      ],
+      "description": "대만 세븐일레븐 치이카와 바퀴 달린 여행가방 3종 (각 NT$980, 4만 원 조금 안 됨).\n예약: 12/16(수) 11:00 ~ 2027/1/13(수) 23:59 / 수령: 12/18(금) 12:00부터 (모두 대만 시간, 한국보다 1시간 늦음)\n크기 약 35×54×22cm, 바퀴 4개라 끌 수도 있고 손으로 들 수도 있음. 겉은 생활방수 원단.\n구매 방법: 대만 세븐일레븐 계산대에서 전단 속 캐릭터별 바코드를 보여주고 결제 (화면은 제일 밝게).\n· 예약한 매장에서만 수령 가능 → 숙소 근처 매장에서 예약 추천\n· 날씨·교통 때문에 늦게 도착할 수 있음\n· 매장마다 수령 가능 수량이 정해져 있어 기간이 남아도 먼저 끝날 수 있음\n· 기내 반입 가능하다고 하나 항공사마다 크기 기준이 다르니 확인 필요\n출처: 대만 세븐일레븐(7-ELEVEN) 전단",
+      "link": "https://www.threads.com/@sevenrain_life/post/Dg6Gqe5k54Q/",
+      "image": "https://scontent-ssn1-1.cdninstagram.com/v/t51.82787-15/958124815_18001395447100308_4862412628806537000_n.webp?_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MTU4MDExNDM5OTE0MDAzOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTIwMC5zZHIucmVndWxhcl9waG90by5DMy5fOCJ9&_nc_ohc=HYsY3n4RJfQQ7kNvwGdLMiF&_nc_oc=AdrB7NcDOLKxFpeSXjNBoNqsmpRw_OKPgYB0rqpaLEKSjpP--i-mkmRI5ZRdWHhFPSs&_nc_zt=23&_nc_ht=scontent-ssn1-1.cdninstagram.com&_nc_gid=kfcxVWbEDnaYJncxtDXMhQ&_nc_ss=7b389&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQW0kS-v3QyQCWxQcjAOn83WIFEQ6ReAHHI5PHGyTZkepA&oe=6B26A35D",
+      "shopIds": [
+        "shop_mxodszeswbjn"
+      ]
+    },
+    {
+      "id": "ev_mxodszetxmnp",
+      "title": "[세븐일레븐 × 치이카와] 세븐넷 쇼핑 굿즈 2탄",
+      "type": "release",
+      "start": "2026-12-18",
+      "end": "",
+      "time": "14:00",
+      "location": "세븐넷 쇼핑 (온라인)",
+      "items": [
+        {
+          "name": "카페컵 모양 파우치 (스트랩 포함)",
+          "price": "2,400엔",
+          "note": "1인 1개"
+        },
+        {
+          "name": "중화만 모양 수납 케이스 달린 에코백",
+          "price": "1,400엔",
+          "note": "1인 1개"
+        }
+      ],
+      "description": "세븐넷 쇼핑에서 콜라보 굿즈 2탄 판매, 12/18(금) 오후 2시. 1인 1개씩.\n(1탄은 12/3 14:00 — 텀블러 2종, 중화만 봉투 파우치)\n※ 가격은 따로 적지 않은 것은 세금 별도 (음식 8%, 굿즈 10% 추가)\n※ 점포마다 안 파는 상품이 있고 발매일이 조금씩 다를 수 있음",
+      "link": "https://7net.omni7.jp/general/002126/fair-chiikawaxmas2026.html",
+      "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMjRfMjQx%2FMDAxNzk1NDk4ODIyNDQz.zqRUapk6f82WM_P9Q_3801GxkgLRb6Z3xMFSgqYpGKEg.Gz52NOyUTMRlNdyPM8AqKeUonmWfi8F9Hp371_3TGj8g.JPEG%2F900_1795498821280.jpg&type=a340",
+      "shopIds": [
+        "shop_mxodszes586b"
+      ]
+    },
+    {
+      "id": "ev_mxodszetvsud",
+      "title": "[Cha-muuu] 치이카와·디즈니 키링 공식몰 발매",
+      "type": "release",
+      "start": "2026-12-18",
+      "end": "",
+      "time": "",
+      "location": "Cha-muuu 공식몰 (온라인)",
+      "items": [
+        {
+          "name": "입체 누이 키링 · 치이카와 / 하치와레 / 우사기 (트위드)",
+          "price": "각 4,500엔",
+          "note": "가방·글자·참은 별도 구매"
+        },
+        {
+          "name": "입체 누이 키링 · 미키 / 미니 / 푸 (합성가죽)",
+          "price": "각 7,000엔",
+          "note": "가방·글자·참은 별도 구매"
+        },
+        {
+          "name": "트래블백 파츠 (전 14종)",
+          "price": "각 1,000엔",
+          "note": ""
+        },
+        {
+          "name": "체인 달린 미니백 파우치 (전 9종)",
+          "price": "각 3,500엔",
+          "note": ""
+        },
+        {
+          "name": "크리스털 문자 파츠 (전 40종)",
+          "price": "각 500엔",
+          "note": ""
+        },
+        {
+          "name": "반입체 메탈 파츠 「디즈니」 (전 5종)",
+          "price": "각 600엔",
+          "note": ""
+        },
+        {
+          "name": "반입체 메탈 파츠 「치이카와」 (전 3종)",
+          "price": "각 600엔",
+          "note": ""
+        },
+        {
+          "name": "알파벳 참 트위드 / 데님 (각 17종)",
+          "price": "각 2,200엔",
+          "note": ""
+        },
+        {
+          "name": "알파벳 참 에퍼스톤 (17종)",
+          "price": "각 2,800엔",
+          "note": ""
+        },
+        {
+          "name": "이소재 MIX 메탈 키홀더 (디즈니, 전 3종)",
+          "price": "각 2,500엔",
+          "note": ""
+        },
+        {
+          "name": "스트랩 (전 9종)",
+          "price": "각 1,500엔",
+          "note": ""
+        },
+        {
+          "name": "자라츠케 참 백 체인",
+          "price": "1,500엔",
+          "note": ""
+        },
+        {
+          "name": "자라츠케 알파벳 참 (전 36종)",
+          "price": "각 1,500~2,000엔",
+          "note": ""
+        },
+        {
+          "name": "입체 참 (전 19종)",
+          "price": "각 3,000엔",
+          "note": ""
+        },
+        {
+          "name": "이소재 MIX 반입체 참 「디즈니」 (전 5종)",
+          "price": "각 2,500엔",
+          "note": ""
+        },
+        {
+          "name": "이소재 MIX 반입체 참 「치이카와」 (전 3종)",
+          "price": "각 2,500엔",
+          "note": ""
+        }
+      ],
+      "description": "Cha-muuu(차무) 공식몰에서 12/18(금)부터 판매. 캐릭터 키링을 고르고 가방 파츠·글자·참을 붙여 나만의 가방 참을 만드는 방식.\n· 치이카와 3종(치이카와·하치와레·우사기) 각 4,500엔(약 3만 7천 원), 디즈니 3종(미키·미니·푸) 각 7,000엔(약 5만 7천 원)\n· 손에 든 가방·글자·참은 모두 따로 구매 (가방 1,000엔, 글자 1개 500엔 등)\n· 가격은 모두 세금 포함\n※ 오모테산도 팝업(12/18~12/27)은 구경만 가능, 상품 판매 없음\n공식 인스타: https://www.instagram.com/chamuuu_official/",
+      "link": "https://cha-muuu.com/",
+      "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEyMTVfMTgg%2FMDAxNzk3MzA3MTE2NzQ4.MtjEL6UiSjfJTQfFlNZqFrc3NbPWax5jQwONd_hgvTQg.z_G9yZiblDQkIqfjCa-6VRwuBpgloogmt5rldm1M9bUg.PNG%2Fimage.png&type=sc960_832",
+      "shopIds": [
+        "shop_mxiodlrm3gse"
+      ]
+    },
+    {
+      "id": "ev_mxodszetf6se",
+      "title": "[세가 프라이즈] 치이카와 프리미엄 돔 쿠션 -라코&후루혼야- (전 2종)",
+      "type": "release",
+      "start": "2026-12-18",
+      "end": "",
+      "time": "12/18부터 순차 출시",
+      "location": "일본 게임센터 (크레인 게임)",
+      "items": [
+        {
+          "name": "프리미엄 돔 쿠션 · 라코",
+          "price": "",
+          "note": "크레인 게임 경품"
+        },
+        {
+          "name": "프리미엄 돔 쿠션 · 후루혼야",
+          "price": "",
+          "note": "크레인 게임 경품"
+        }
+      ],
+      "description": "세가 프라이즈에서 폭신폭신하고 귀여운 큰 돔 쿠션 등장. 크레인 게임 경품 (판매 상품 아님).\n12월 18일(금)부터 순차 출시.\n자세한 내용은 세가 플라자 공식 페이지 확인.\n출처: 치이카와 굿즈 공식 X @chiikawa_kouhou",
+      "link": "https://segaplaza.jp/prize/D123541/",
+      "image": "",
+      "shopIds": [
+        "shop_mxodszesk8re"
+      ]
+    },
+    {
+      "id": "ev_mxodszetcb9h",
+      "title": "[토킹] 치이카와 신작 양말",
+      "type": "release",
+      "start": "2026-12-18",
+      "end": "",
+      "time": "12/18부터 순차 출시",
+      "location": "돈키호테 등 일본 전국 대형 매장, 치이카와랜드, 토킹 EC",
+      "items": [
+        {
+          "name": "치이카와 신작 양말 (사이즈 23~25cm)",
+          "price": "",
+          "note": "즐거운 패턴"
+        }
+      ],
+      "description": "치이카와에 즐거운 패턴의 신작 양말 등장 (사이즈 23~25cm).\n12월 18일(금)부터 순차적으로 돈키호테 등 전국 대형 매장, 치이카와랜드, 토킹 EC에서 출시.\n※ 가격·종류 수는 공지에 없음 — 토킹 사이트 확인.\n출처: 치이카와 굿즈 공식 X @chiikawa_kouhou",
+      "link": "https://shop.talking.design/",
+      "image": "",
+      "shopIds": [
+        "shop_mxcmt9gzyuwc"
+      ]
+    },
+    {
+      "id": "ev_mxodszeutqvc",
+      "title": "[세븐일레븐 × 치이카와] 크리스마스 케이크·치킨 배럴",
+      "type": "release",
+      "start": "2026-12-19",
+      "end": "",
+      "time": "",
+      "location": "일본 세븐일레븐 점포",
+      "items": [
+        {
+          "name": "사이좋은 크리스마스 가마쿠라 (지름 약 15cm)",
+          "price": "4,300엔",
+          "note": "오리지널 볼록 스티커 포함"
+        },
+        {
+          "name": "폭신폭신 크리스마스 케이크 (지름 약 10cm)",
+          "price": "1,500엔",
+          "note": ""
+        },
+        {
+          "name": "치킨 배럴",
+          "price": "",
+          "note": "대상 치킨 할인 전 세금 포함 2,500엔 이상 구매 시 · 수량 한정"
+        }
+      ],
+      "description": "크리스마스 케이크 2종 12/19부터 수령.\n치킨 배럴: 대상 치킨을 할인 전 세금 포함 2,500엔 이상 한 번에 사면 치이카와 크리스마스 그림 배럴 통에 담아 줌 (12/19~, 수량 한정).\n※ 가격은 따로 적지 않은 것은 세금 별도 (음식 8%, 굿즈 10% 추가)\n※ 점포마다 안 파는 상품이 있고 발매일이 조금씩 다를 수 있음",
+      "link": "https://www.sej.co.jp/cmp/ck2612/",
+      "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMjRfMjQx%2FMDAxNzk1NDk4ODIyNDQz.zqRUapk6f82WM_P9Q_3801GxkgLRb6Z3xMFSgqYpGKEg.Gz52NOyUTMRlNdyPM8AqKeUonmWfi8F9Hp371_3TGj8g.JPEG%2F900_1795498821280.jpg&type=a340",
+      "shopIds": [
+        "shop_mxodszes586b"
+      ]
+    },
+    {
+      "id": "ev_mxodszeu6tqu",
+      "title": "[세븐일레븐 × 치이카와] 크리스마스 추첨",
+      "type": "lottery",
+      "start": "2026-12-19",
+      "end": "2027-01-15",
+      "time": "LINE 응모 12/19 ~ 1/15",
+      "location": "LINE 응모",
+      "items": [
+        {
+          "name": "A상 쿠션 & 블랭킷",
+          "price": "",
+          "note": "100명"
+        },
+        {
+          "name": "B상 치킨 배럴 모양 파티 세트",
+          "price": "",
+          "note": "200명"
+        },
+        {
+          "name": "C상 세븐카페 커피·스무디 무료권",
+          "price": "",
+          "note": "10,000명"
+        }
+      ],
+      "description": "크리스마스 케이크·치킨 등 대상 상품을 한 번에 세금 별도 2,000엔 살 때마다 1포인트. 점포는 12/19~12/25 영수증만 대상.\nLINE으로 12/19 ~ 2027/1/15 응모, 발표 1/22.\n※ 경품은 일본 국내만 발송",
+      "link": "https://www.sej.co.jp/cmp/cck2609/",
+      "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMjRfMjQx%2FMDAxNzk1NDk4ODIyNDQz.zqRUapk6f82WM_P9Q_3801GxkgLRb6Z3xMFSgqYpGKEg.Gz52NOyUTMRlNdyPM8AqKeUonmWfi8F9Hp371_3TGj8g.JPEG%2F900_1795498821280.jpg&type=a340",
+      "shopIds": [
+        "shop_mxodszes586b"
+      ]
+    },
+    {
+      "id": "ev_mxodszeuarxo",
+      "title": "[세븐일레븐 × 치이카와] 에호마키 예약",
+      "type": "preorder",
+      "start": "2026-12-21",
+      "end": "",
+      "time": "12/21 10:01~",
+      "location": "일본 세븐일레븐 점포",
+      "items": [
+        {
+          "name": "새우카츠 타르타르 에호마키",
+          "price": "428엔",
+          "note": "수량 한정"
+        },
+        {
+          "name": "샐러드 에호마키",
+          "price": "398엔",
+          "note": "수량 한정"
+        }
+      ],
+      "description": "치이카와 에호마키 2종 예약, 12/21 오전 10시 1분부터 시작. 수량 한정.\n※ 가격은 따로 적지 않은 것은 세금 별도 (음식 8%, 굿즈 10% 추가)\n※ 점포마다 안 파는 상품이 있고 발매일이 조금씩 다를 수 있음",
+      "link": "https://www.sej.co.jp/cmp/ck2612/",
+      "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMjRfMjQx%2FMDAxNzk1NDk4ODIyNDQz.zqRUapk6f82WM_P9Q_3801GxkgLRb6Z3xMFSgqYpGKEg.Gz52NOyUTMRlNdyPM8AqKeUonmWfi8F9Hp371_3TGj8g.JPEG%2F900_1795498821280.jpg&type=a340",
+      "shopIds": [
+        "shop_mxodszes586b"
+      ]
+    },
+    {
+      "id": "ev_mxodszeuq7r0",
+      "title": "[대만 패밀리마트] 2027 설날 치이카와 선물세트",
+      "type": "release",
+      "start": "2026-12-23",
+      "end": "2027-02-09",
+      "time": "할인 행사 기간 (판매 시작일 미표기)",
+      "location": "대만 패밀리마트 매장",
+      "items": [
+        {
+          "name": "리본 저금통 젤리 세트 · 하치와레",
+          "price": "NT$699",
+          "note": "높이 약 16cm 저금통 + 금원보 모양 젤리 60g"
+        },
+        {
+          "name": "리본 저금통 젤리 세트 · 치이카와",
+          "price": "NT$699",
+          "note": "높이 약 16cm 저금통 + 금원보 모양 젤리 60g"
+        },
+        {
+          "name": "리본 저금통 젤리 세트 · 우사기",
+          "price": "NT$699",
+          "note": "높이 약 16cm 저금통 + 금원보 모양 젤리 60g"
+        },
+        {
+          "name": "一之鄉 꿀카스테라 세트",
+          "price": "NT$350",
+          "note": "빨간 틴케이스 + 캐릭터 도장 카스테라"
+        },
+        {
+          "name": "분홍 자동차 틴케이스",
+          "price": "NT$299",
+          "note": "딸기연유맛 과자 15g×4, 다 먹으면 저금통"
+        }
+      ],
+      "description": "대만 패밀리마트 2027 설날 선물 카탈로그 치이카와 상품.\n리본 저금통 + 젤리 세트 3종(하치와레·치이카와·우사기) 각 NT$699(약 2만 8천 원), 一之鄉 꿀카스테라 세트 NT$350(약 1만 4천 원), 분홍 자동차 틴케이스 NT$299(약 1만 2천 원).\n판매 시작일은 따로 없음 — 할인 행사가 12/23 ~ 2027/2/9 (이미 매장에 깔린 곳도 있음).\n할인: 지정 선물세트 2개 12%, 4개 20% (결제수단 조건 있고 빠지는 상품 있음).\n※ 수량 한정, 다 팔리면 종료.\n출처: X @TWChiikawa 12/10 게시물 (대만 패밀리마트 카탈로그 사진)",
+      "link": "https://x.com/TWChiikawa/status/2130905980330487811",
+      "image": "",
+      "shopIds": [
+        "shop_mxodszesp8hy"
+      ]
+    },
+    {
+      "id": "ev_mxodszeul1gp",
+      "title": "[대만] CHIIKAWA SHOP in TAIPEI 복숭아 마스코트 신상",
+      "type": "release",
+      "start": "2026-12-25",
+      "end": "",
+      "time": "",
+      "location": "대만 타이베이 CHIIKAWA SHOP",
+      "items": [
+        {
+          "name": "복숭아 마스코트 · 치이카와",
+          "price": "1,870엔",
+          "note": "1회계 각 1점까지"
+        },
+        {
+          "name": "복숭아 마스코트 · 하치와레",
+          "price": "1,870엔",
+          "note": "1회계 각 1점까지"
+        },
+        {
+          "name": "복숭아 마스코트 · 우사기",
+          "price": "1,870엔",
+          "note": "1회계 각 1점까지"
+        }
+      ],
+      "description": "CHIIKAWA SHOP in TAIPEI 2026년 12월 25일 발매 신상품.\n복숭아(수도) 모양 탈을 쓴 마스코트 3종 (치이카와·하치와레·우사기), 뒷면은 복숭아 잎 + 壽 마크.\n가격: 각 1,870엔(세금 포함) 표기 — 현지 판매가(NT$)는 매장 확인\n구매 제한: 1회계 각 1점까지\n출처: 치이카와 공식 인포 페이지",
+      "link": "https://chiikawa-info.jp/ck_w/taipei/index.html",
+      "image": "https://chiikawa-info.jp/ck_w/taipei/img/ck_261225_02gn.jpg",
+      "shopIds": [
+        "shop_mxodszes0e5i"
+      ]
+    },
+    {
+      "id": "ev_mxodszeum8k4",
+      "title": "[세븐일레븐 × 치이카와] 연말 LINE 스탬프 랠리",
+      "type": "etc",
+      "start": "2026-12-26",
+      "end": "2027-01-04",
+      "time": "",
+      "location": "일본 세븐일레븐 점포 · LINE",
+      "items": [],
+      "description": "12/26(토) ~ 2027/1/4(월), 점포에 있는 코드를 찍어 치이카와 스탬프 4종 모으기.\n2개 모으면 한정 폰 배경화면, 4개 모으면 오미쿠지권.\n자세한 내용은 12/23 오전 10시 공개 예정.",
+      "link": "https://www.sej.co.jp/cmp/ck2612/",
+      "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMjRfMjQx%2FMDAxNzk1NDk4ODIyNDQz.zqRUapk6f82WM_P9Q_3801GxkgLRb6Z3xMFSgqYpGKEg.Gz52NOyUTMRlNdyPM8AqKeUonmWfi8F9Hp371_3TGj8g.JPEG%2F900_1795498821280.jpg&type=a340",
+      "shopIds": [
+        "shop_mxodszes586b"
+      ]
+    },
+    {
+      "id": "ev_mxodszeue6my",
+      "title": "[일본 치이카와마켓] 연말연시 휴무 안내",
+      "type": "etc",
+      "start": "2026-12-29",
+      "end": "2027-01-03",
+      "time": "",
+      "location": "",
+      "items": [],
+      "description": "일본 치이카와마켓 연말연시 휴무.\n· 출고 창고 휴무일: 2026.12.30(수) ~ 2027.1.3(일)\n· 고객 지원 휴무일: 2026.12.29(화) ~ 2027.1.3(일)\n\n※ 휴무 기간 중에도 주문은 받지만, 이 기간 주문은 1/4(월) 이후 순차 출고라 평소보다 시간이 걸림.\n※ 휴무 전 주문도 출고가 1/4(월) 이후가 될 수 있음.\n※ 연말연시는 배송업체 업무 축소 등으로 평소보다 배송이 늦어질 수 있고, 날씨에 따라서도 늦어질 수 있음.\n※ 휴무 기간 중 문의는 1/4(월)부터 순차 답변. 휴무 전 문의도 내용에 따라 1/4 이후 답변될 수 있음.",
+      "link": "https://chiikawamarket.jp/",
+      "image": "",
+      "shopIds": [
+        "shop_mweq59d700vv"
+      ]
+    },
+    {
+      "id": "ev_mxodszeuq9yc",
+      "title": "[프라이즈] 치이카와 발렌타인 동전 지갑 파우치 ①②",
+      "type": "release",
+      "start": "2027-01-01",
+      "end": "2027-01-31",
+      "time": "2027년 1월경",
+      "location": "일본 게임센터 (프라이즈)",
+      "items": [
+        {
+          "name": "발렌타인 동전 지갑 파우치 ①",
+          "price": "",
+          "note": "프라이즈 경품"
+        },
+        {
+          "name": "발렌타인 동전 지갑 파우치 ②",
+          "price": "",
+          "note": "프라이즈 경품"
+        }
+      ],
+      "description": "프라이즈 신상품 — 발렌타인 동전 지갑 파우치 ①②, 2027년 1월경 등장 예정 (정확한 날짜 미정 → 1월 전체로 입력).\n③은 2027년 2월경.\n크레인게임 등 프라이즈 경품 (판매 상품 아님). 세부 사항은 추후 공지.\n※ 판매처(제조사)는 캡처에 계정명이 없어 PARADE 프라이즈로 임시 입력 — 확인 필요.",
+      "link": "https://www.parade-inc.net/",
+      "image": "https://cafeptthumb-phinf.pstatic.net/MjAyNjEyMTFfODYg/MDAxNzk2OTg0NDg4MDk2.7y9AsOvI94wC6fqFLdvC1NUg1q6mS6MMr9y3QUFanA8g.XLgL8flj4WzoUcmy9YshGzHxs0N2N7i-N-dT0zQSRV0g.JPEG/image%EF%BC%8Dwork%EF%BC%8D9052581169746015678.jpg?type=w1600",
+      "shopIds": [
+        "shop_mxcmt9gz0f6i"
+      ]
+    },
+    {
+      "id": "ev_mxodszeumfhs",
+      "title": "[프라이즈] 치이카와 발렌타인 동전 지갑 파우치 ③",
+      "type": "release",
+      "start": "2027-02-01",
+      "end": "2027-02-28",
+      "time": "2027년 2월경",
+      "location": "일본 게임센터 (프라이즈)",
+      "items": [
+        {
+          "name": "발렌타인 동전 지갑 파우치 ③",
+          "price": "",
+          "note": "프라이즈 경품"
+        }
+      ],
+      "description": "프라이즈 신상품 — 발렌타인 동전 지갑 파우치 ③, 2027년 2월경 등장 예정 (정확한 날짜 미정 → 2월 전체로 입력).\n크레인게임 등 프라이즈 경품 (판매 상품 아님). 세부 사항은 추후 공지.\n※ 판매처(제조사)는 캡처에 계정명이 없어 PARADE 프라이즈로 임시 입력 — 확인 필요.",
+      "link": "https://www.parade-inc.net/",
+      "image": "",
+      "shopIds": [
+        "shop_mxcmt9gz0f6i"
+      ]
+    },
+    {
+      "id": "ev_mxodszeu9x3e",
+      "title": "[엔스카이] 치이카와 mitamemo 티켓 파일 2 재판",
+      "type": "preorder",
+      "start": "2027-02-01",
+      "end": "2027-02-28",
+      "time": "2027년 2월 발매 예정",
+      "location": "애니메이트 온라인 (예약 접수 중)",
+      "items": [
+        {
+          "name": "mitamemo 티켓 파일 2 (전 14종)",
+          "price": "참고가 385엔",
+          "note": "세금 포함 · 재판"
+        }
+      ],
+      "description": "티켓처럼 생긴 미니 클리어파일 mitamemo 티켓 파일 2 재판. 영화 티켓, 식권(면), 커트권, 야키니쿠 쿠폰권, 고민가 숙박권 등 전 14종.\n앞면·뒷면 그림이 다르고 안쪽에도 그림이 따로 들어가 있음.\n애니메이트 온라인에서 예약 접수 중, 2027년 2월 발매 예정 (정확한 날짜 미정 → 2월 전체로 입력). 참고가 385엔(세금 포함).\n※ 애니메이트 온라인은 한국에서 바로 접속이 안 됨 — 일본 주소나 배대지 이용자 참고.",
+      "link": "",
+      "image": "https://cafe24.poxo.com/ec01/figurepresso89/3Pe8mCH53f/wq7uy09mTDwss5Gf6w+7pKU8eWS1hgi2lf87sEf0WJDnY50i1NL/4VghTJHnlTI7rL+TkFPU/OA==/_/web/product/big/202407/c14a1928414e0dd2704a39926ff294b9.jpg",
+      "shopIds": [
+        "shop_mxodszes59d6"
+      ]
+    },
+    {
+      "id": "ev_mxodszeuo1aj",
+      "title": "[구르망디즈] 치이카와 포왓토모(ぽわっとも) 별 모양 5종",
+      "type": "release",
+      "start": "2027-03-21",
+      "end": "2027-03-31",
+      "time": "2027년 3월 하순 예정",
+      "location": "치이카와랜드, 치이카와마켓 등",
+      "items": [
+        {
+          "name": "포왓토모 별 모양 · 모몽가",
+          "price": "1,848엔",
+          "note": ""
+        },
+        {
+          "name": "포왓토모 별 모양 · 쿠리만주",
+          "price": "1,848엔",
+          "note": ""
+        },
+        {
+          "name": "포왓토모 별 모양 · 라코",
+          "price": "1,848엔",
+          "note": ""
+        },
+        {
+          "name": "포왓토모 별 모양 · 시사",
+          "price": "1,848엔",
+          "note": ""
+        },
+        {
+          "name": "포왓토모 별 모양 · 카니",
+          "price": "1,848엔",
+          "note": ""
+        }
+      ],
+      "description": "폰 등 기기의 USB Type-C 단자에 꽂으면 빛나는 액세서리 핀 '포왓토모' 새 버전 (별 모양, 5종, 각 1,848엔 세금 포함).\n기존 치이카와·하치와레·우사기 3종과 같은 시리즈 — 모으면 8종.\n기기에서 전기를 받아 빛나는 방식이라 배터리 없음, 폰이 잠자기 상태여도 계속 빛남.\n판매: 치이카와랜드, 치이카와마켓 등에서 2027년 3월 하순부터 예정 (정확한 날짜 미정 → 3/21~3/31로 입력).\n구르망디즈 공식몰에서 이미 예약 접수 중 (일본 국내 배송만, 해외 발송 불가).\n※ 기기 단자 주변 모양에 따라 안 꽂힐 수 있음 (폰 케이스 아래쪽이 두툼하면 확인 필요)\n※ 충전기·보조배터리에 따라 불이 오래 안 켜질 수 있음\n출처: 구르망디즈 공식 X",
+      "link": "https://x.com/gourmandise_tw/status/2131207348148736015",
+      "image": "",
+      "shopIds": [
+        "shop_mxodszes4g39"
       ]
     }
   ]
