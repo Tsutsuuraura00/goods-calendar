@@ -384,7 +384,7 @@ function openModal(id) {
   const img = safeUrl(e.image), link = safeUrl(e.link);
   $('modal').innerHTML = `
     <button class="btn icon close" aria-label="닫기" data-close>×</button>
-    ${img ? `<img class="hero" src="${esc(img)}" alt="">` : ''}
+    ${img ? `<img class="hero" src="${esc(img)}" alt="" referrerpolicy="no-referrer" loading="lazy">` : ''}
     <div class="in">
       <span class="badge" style="--c:${t.color}">${t.label}</span>
       <h3>${esc(e.title)}</h3>
